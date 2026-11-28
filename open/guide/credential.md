@@ -23,7 +23,7 @@
 
 ## 创建应用
 
-1. 登录 [beaver-open](https://github.com/wsrh8888/beaver-open) 开放平台门户
+1. 登录 [beaver-open](https://github.com/beaver-im/beaver-web-open) 开放平台门户
 2. 完成开发者申请（若开启审核）
 3. 创建应用，在应用详情查看 **AppID**、**AppSecret**
 

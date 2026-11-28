@@ -59,5 +59,5 @@
 ## 相关仓库
 
 - [beaver-desktop](https://github.com/wsrh8888/beaver-desktop) - 桌面端源码
-- [beaver-oauth](https://github.com/wsrh8888/beaver-oauth) - OAuth 授权登录页（桌面扫码/密码登录依赖）
+- [beaver-oauth](https://github.com/beaver-im/beaver-web-oauth) - OAuth 授权登录页（桌面扫码/密码登录依赖）
 - [beaver-server](https://github.com/wsrh8888/beaver-server) - 后端服务

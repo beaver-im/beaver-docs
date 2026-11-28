@@ -28,7 +28,7 @@
 ## 安装依赖
 
 ```bash
-git clone https://github.com/wsrh8888/beaver-oauth.git
+git clone https://github.com/beaver-im/beaver-web-oauth.git
 cd beaver-oauth
 npm install
 ```

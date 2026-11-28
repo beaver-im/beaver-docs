@@ -81,9 +81,9 @@ Beaver IM is a lightweight, high-performance, and security-focused open-source i
 |---------|------------|-------------|
 | **beaver-server-package** | [GitHub](https://github.com/beaver-im) | Independent optional backend services (`ai`, `backend`, `call`, `observability`, `online`, `open`, `social`) |
 | **beaver-desktop-package** | [GitHub](https://github.com/beaver-im) | Independent optional desktop capability packs (`beaver-desktop-ai`, `beaver-desktop-online`) |
-| **beaver-manager** | [GitHub](https://github.com/beaver-im/beaver-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-manager) | Admin management panel (pairs with `beaver-server-backend`) |
-| **beaver-open** | [GitHub](https://github.com/beaver-im/beaver-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-open) | Open platform portal (pairs with `beaver-server-open`) |
-| **beaver-oauth** | [GitHub](https://github.com/beaver-im/beaver-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-oauth) | OAuth authorization portal (pairs with `beaver-server-open`) |
+| **beaver-web-manager** | [GitHub](https://github.com/beaver-im/beaver-web-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-manager) | Admin management panel (pairs with `beaver-server-backend`) |
+| **beaver-web-open** | [GitHub](https://github.com/beaver-im/beaver-web-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-open) | Open platform portal (pairs with `beaver-server-open`) |
+| **beaver-web-oauth** | [GitHub](https://github.com/beaver-im/beaver-web-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-oauth) | OAuth authorization portal (pairs with `beaver-server-open`) |
 | **beaver-sdk** | [GitHub](https://github.com/beaver-im/beaver-sdk) | OpenClaw / JS SDK (optional developer integration suite) |
 | **beaver-docs** | [GitHub](https://github.com/beaver-im/beaver-docs) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-docs) | Official documentation & deployment guides (this repo) |
 

@@ -21,7 +21,7 @@
 
 # Web 授权页概述
 
-面向**第三方网站 / H5** 的开源授权页（[beaver-oauth](https://github.com/wsrh8888/beaver-oauth)）。用户从你的站点跳转到本页完成扫码或密码登录，再带着 `code` 回跳。
+面向**第三方网站 / H5** 的开源授权页（[beaver-oauth](https://github.com/beaver-im/beaver-web-oauth)）。用户从你的站点跳转到本页完成扫码或密码登录，再带着 `code` 回跳。
 
 页面内嵌 [JS-SDK](/sdk/js-sdk) 的 `<beaver-login>` 组件，部署本仓库即可，无需再单独装 SDK。
 

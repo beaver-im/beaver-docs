@@ -21,7 +21,7 @@
 
 # 后台管理系统概述
 
-海狸 IM 的后台管理 Web 端（**beaver-manager**），基于 **Vue 3 + Element Plus + TypeScript** 开发，对接 **beaver-server** 管理接口使用。
+海狸 IM 的后台管理 Web 端（**beaver-web-manager**），基于 **Vue 3 + Element Plus + TypeScript** 开发，对接 **beaver-server** 管理接口使用。
 
 
 ## 功能模块
@@ -59,7 +59,7 @@
 
 ## 相关仓库
 
-- [beaver-manager](https://github.com/wsrh8888/beaver-manager) - 后台管理系统源码
+- [beaver-manager](https://github.com/beaver-im/beaver-web-manager) - 后台管理系统源码
 - [beaver-server](https://github.com/wsrh8888/beaver-server) - 后端服务（管理端 API 依赖）
-- [beaver-open](https://github.com/wsrh8888/beaver-open) - 开放平台门户（面向开发者）
+- [beaver-open](https://github.com/beaver-im/beaver-web-open) - 开放平台门户（面向开发者）
 - [beaver-desktop](https://github.com/wsrh8888/beaver-desktop) - 桌面端（版本发布、OAuth 等与之联动）

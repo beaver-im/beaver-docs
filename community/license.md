@@ -49,9 +49,9 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 | **beaver-server** | [GitHub](https://github.com/wsrh8888/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | 服务端 |
 | **beaver-desktop** | [GitHub](https://github.com/wsrh8888/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | 桌面端 |
 | **beaver-flutter** | [GitHub](https://github.com/wsrh8888/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | 移动端 |
-| **beaver-manager** | [GitHub](https://github.com/wsrh8888/beaver-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-manager) | 管理后台 |
-| **beaver-open** | [GitHub](https://github.com/wsrh8888/beaver-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-open) | 开放平台 |
-| **beaver-oauth** | [GitHub](https://github.com/wsrh8888/beaver-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-oauth) | OAuth 授权登录 |
+| **beaver-web-manager** | [GitHub](https://github.com/beaver-im/beaver-web-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-manager) | 管理后台 |
+| **beaver-web-open** | [GitHub](https://github.com/beaver-im/beaver-web-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-open) | 开放平台 |
+| **beaver-web-oauth** | [GitHub](https://github.com/beaver-im/beaver-web-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-oauth) | OAuth 授权登录 |
 | **beaver-docs** | [GitHub](https://github.com/wsrh8888/beaver-docs) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-docs) | 文档站 |
 
 ---
@@ -97,7 +97,7 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 - beaver-server   服务端    https://github.com/wsrh8888/beaver-server
 - beaver-desktop  桌面端    https://github.com/wsrh8888/beaver-desktop
 - beaver-flutter  移动端    https://github.com/wsrh8888/beaver-flutter
-- beaver-manager  管理后台  https://github.com/wsrh8888/beaver-manager
+- beaver-manager  管理后台  https://github.com/beaver-im/beaver-web-manager
 （用到 open / oauth / docs 等，同样必须列出）
 ```
 
@@ -108,9 +108,9 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 | 服务端 | beaver-server |
 | 桌面端 | beaver-desktop |
 | 移动端 App | beaver-flutter |
-| 管理后台 | beaver-manager |
-| 开放平台 | beaver-open |
-| OAuth 授权页 | beaver-oauth |
+| 管理后台 | beaver-web-manager |
+| 开放平台 | beaver-web-open |
+| OAuth 授权页 | beaver-web-oauth |
 | 文档站二次分发等 | beaver-docs |
 
 整包部署了多端，就要在署名界面把**上述实际用到的仓库全部列出**（可点击或可复制的官方地址）。未使用的仓库可不列；**已使用却故意漏列，视为未履行署名义务。**
