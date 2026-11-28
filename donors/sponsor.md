@@ -23,7 +23,6 @@ description: 支持海狸IM项目发展，您的每一份赞助都将用于项�
   beaver-docs-header-v1
 -->
 
-
 # <img src="/image/community/heart.svg" alt="赞助支持" style="width: 32px; height: 32px; vertical-align: middle; margin-right: 8px; display: inline-block;">赞助支持
 
 海狸IM是一个开源项目，由个人和团队成员利用业余时间进行开发和维护。您的赞助将直接用于项目的长期发展，包括：
@@ -43,8 +42,10 @@ description: 支持海狸IM项目发展，您的每一份赞助都将用于项�
 
 ## <img src="/image/community/pray.svg" alt="特别感谢" style="width: 32px; height: 32px; vertical-align: middle; margin-right: 8px; display: inline-block;">特别感谢
 
-感谢所有赞助者的支持，是您们的贡献让海狸IM能够持续发展，为更多用户提供优质的服务。
+感谢所有赞助者的支持。捐助记录已单独成页公示：
+
+**[<img src="/image/community/pointing-right.svg" alt="查看捐献鸣谢" style="width: 16px; height: 16px; vertical-align: middle; margin-right: 4px; display: inline-block;">查看捐献鸣谢](/donors/)**
 
 ---
 
-**[← 返回社区首页](/community)**
+**[← 返回捐献鸣谢](/donors/)**

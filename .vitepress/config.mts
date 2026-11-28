@@ -139,6 +139,7 @@ export default defineConfig({
       { text: '开放平台', link: '/open/' },
       { text: 'SDK', link: '/sdk/' },
       // { text: '价格', link: '/commercial/' },
+      { text: '捐献鸣谢', link: '/donors/' },
       { text: '关于', link: '/community/' },
     ],
 
@@ -430,12 +431,21 @@ export default defineConfig({
         }
       ],
 
+      '/donors/': [
+        {
+          text: '捐献鸣谢',
+          items: [
+            { text: '捐献鸣谢', link: '/donors/' },
+            { text: '赞助支持', link: '/donors/sponsor' }
+          ]
+        }
+      ],
+
       '/community/': [
         {
           text: '社区交流',
           items: [
-            { text: '社区首页', link: '/community/' },
-            { text: '赞助支持', link: '/community/sponsor' }
+            { text: '社区首页', link: '/community/' }
           ]
         },
         {
