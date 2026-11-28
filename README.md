@@ -22,8 +22,10 @@
 # 🦫 海狸IM  官方文档
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Go](https://img.shields.io/badge/go-1.21+-blue.svg)](https://golang.org/)
-[![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.6.0+-green.svg)](https://github.com/zeromicro/go-zero)
+[![Version](https://img.shields.io/badge/version-3.0.4-blue.svg)](package.json)
+[![Go](https://img.shields.io/badge/go-1.26.8-blue.svg)](https://golang.org/)
+[![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.7.4-green.svg)](https://github.com/zeromicro/go-zero)
+[![QQ群](https://img.shields.io/badge/QQ群-1013328597%2B-blue.svg)](https://qm.qq.com/q/82rbf7QBzO)
 
 > 🚀 **企业级即时通讯平台官方文档** - 海狸IM的完整使用指南和技术文档
 
@@ -33,25 +35,26 @@
 
 ## 🌟 项目简介
 
-海狸IM是一款轻量级、高性能、重安全专注于私有化部署的开源即时通讯系统，为企业和开发者提供完整的即时通讯解决方案。
+海狸IM是一款轻量级、高性能、重安全、专注于私有化部署的开源即时通讯系统。**核心后端（`beaver-server`）与核心客户端（`beaver-flutter` / `beaver-desktop`）自身即构成完整可运行的 IM 闭环**；`beaver-server-package` 与 `beaver-desktop-package` 下的各能力包均为**独立可选的增值服务**，不部署/不安装也不影响核心 IM 正常使用。
 
 ### 🎯 核心特性
 
-- 🆓 **开源免费** - Apache-2.0协议， 可商用
-- 🔏 **私有化部署** - 数据完全自主控制
-- 🆚 **消息必达** - TCP + ACK机制保证消息送达
-- 🔐 **内容安全** - 端到端加密传输
-- 💽 **永久存储** - 消息永久保存不丢失
-- 📱 **多端同步** - 支持全平台实时同步
-- 📟 **全平台支持** - iOS、Android、Windows、macOS、Linux、Web
+- 🆓 **开源免费** - MIT 协议开源，个人学习、闭源自用商用及二次开源均可免费
+- 🔏 **私有化部署** - 核心服务独立闭环，数据完全自主控制
+- 🆚 **消息必达** - WebSocket + ACK 机制与 `datasync` 增量同步保证消息送达
+- 🔐 **内容安全** - 网关 JWT 验签 + ES256 断言与 S2S 机器票隔离
+- 💽 **永久存储** - 服务端持久化与客户端本地库协同存储
+- 📱 **多端同步** - 支持移动端、桌面端实时增量同步
+- 📟 **全平台与可选扩展** - 覆盖 Android、iOS、Windows、macOS、Linux、Web，按需选配 AI、通话、在线文档、社交圈子、开放平台与可观测性增值服务
 
 ### 🏗️ 技术架构
 
-- **后端**: Go + go-zero微服务框架
-- **移动端**: uni-app + Vue 3 + TypeScript
-- **桌面端**: Electron + Vue 3 + TypeScript
-- **管理后台**: Vue 3 + Element Plus + TypeScript
-- **文档**: VitePress + Vue 3
+- **核心后端**: Go 1.26.8 + go-zero v1.7.4 微服务架构（`beaver-server`）
+- **移动端**: Flutter + Dart（`beaver-flutter`）
+- **桌面端**: Electron + Vue 3 + TypeScript（`beaver-desktop`）
+- **门户与管理后台**: Vue 3 + Element Plus + TypeScript（`beaver-manager` / `beaver-open` / `beaver-oauth`）
+- **开放平台 SDK**: TypeScript Monorepo（`beaver-sdk`）
+- **文档**: VitePress + Vue 3（`beaver-docs`）
 
 ## 🌐 官方地址
 
@@ -62,14 +65,20 @@
 
 ## 🔗 相关项目
 
-| 项目 | 仓库地址 | 说明 |
-|------|----------|------|
-| **beaver-server** | [GitHub](https://github.com/wsrh8888/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | 后端微服务 |
-| **beaver-flutter** | [GitHub](https://github.com/wsrh8888/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | 移动端（Flutter，推荐） |
-| **beaver-desktop** | [GitHub](https://github.com/wsrh8888/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | 桌面端（Electron） |
-| **beaver-manager** | [GitHub](https://github.com/wsrh8888/beaver-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-manager) | 后台管理系统 |
-| **beaver-open** | [GitHub](https://github.com/wsrh8888/beaver-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-open) | 开放平台 |
-| **beaver-oauth** | [GitHub](https://github.com/wsrh8888/beaver-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-oauth) | OAuth 授权登录 |
+以下仓库均位于 GitHub `beaver-im` 组织。**核心模块自己就是一个完整闭环**；`beaver-server-package/` 与 `beaver-desktop-package/` 均为**独立可选的增值服务/能力包**。
+
+| 类别 | 项目 | 仓库地址 | 说明 |
+|------|------|----------|------|
+| **核心闭环** | beaver-server | [GitHub](https://github.com/beaver-im/beaver-server) | 后端微服务核心仓（自身即完整闭环） |
+| | beaver-flutter | [GitHub](https://github.com/beaver-im/beaver-flutter) | 移动端（Flutter，推荐） |
+| | beaver-desktop | [GitHub](https://github.com/beaver-im/beaver-desktop) | 桌面端核心（Electron） |
+| **门户 / SDK / 文档** | beaver-manager | [GitHub](https://github.com/beaver-im/beaver-manager) | 后台管理系统 |
+| | beaver-open | [GitHub](https://github.com/beaver-im/beaver-open) | 开放平台门户 |
+| | beaver-oauth | [GitHub](https://github.com/beaver-im/beaver-oauth) | OAuth 授权登录 |
+| | beaver-sdk | [GitHub](https://github.com/beaver-im/beaver-sdk) | JS SDK & OpenClaw 插件 |
+| | beaver-docs | [GitHub](https://github.com/beaver-im/beaver-docs) | 官方文档站点（本仓库） |
+| **可选服务端增值包** | beaver-server-package | [beaver-server-ai](https://github.com/beaver-im/beaver-server-ai) · [backend](https://github.com/beaver-im/beaver-server-backend) · [call](https://github.com/beaver-im/beaver-server-call) · [observability](https://github.com/beaver-im/beaver-server-observability) · [online](https://github.com/beaver-im/beaver-server-online) · [open](https://github.com/beaver-im/beaver-server-open) · [social](https://github.com/beaver-im/beaver-server-social) | 独立可选增值服务（不部署不影响核心 IM） |
+| **可选桌面增值包** | beaver-desktop-package | [beaver-desktop-ai](https://github.com/beaver-im/beaver-desktop-ai) · [online](https://github.com/beaver-im/beaver-desktop-online) | 桌面端独立可选能力包 |
 ## 📚 文档与帮助
 
 - 📖 **详细文档**: [Beaver IM 文档](https://wsrh8888.github.io/beaver-docs/)

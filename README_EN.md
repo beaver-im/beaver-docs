@@ -22,8 +22,9 @@
 # 🦫 Beaver IM Official Documentation
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Go](https://img.shields.io/badge/go-1.21+-blue.svg)](https://golang.org/)
-[![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.6.0+-green.svg)](https://github.com/zeromicro/go-zero)
+[![Version](https://img.shields.io/badge/version-3.0.4-blue.svg)](package.json)
+[![Go](https://img.shields.io/badge/go-1.26.8-blue.svg)](https://golang.org/)
+[![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.7.4-green.svg)](https://github.com/zeromicro/go-zero)
 
 > 🚀 **Enterprise Instant Messaging Platform Official Documentation** - Complete usage guide and technical documentation for Beaver IM
 
@@ -35,9 +36,13 @@
 
 Beaver IM is a lightweight, high-performance, and security-focused open-source instant messaging system dedicated to private deployment, providing complete instant messaging solutions for enterprises and developers.
 
+> 💡 **Modular Architecture — Core Closed Loop vs. Optional Value-Added Services**:
+> - **Core Closed Loop (`beaver-server` + `beaver-flutter` / `beaver-desktop`)**: Complete instant messaging works out of the box on its own, including accounts, friendships, single/group chats, real-time messaging, multi-device sync, file transfer, notifications, and emoji management.
+> - **Optional Value-Added Services (`beaver-server-package/*`, `beaver-desktop-package/*`, `beaver-manager`, `beaver-open`, `beaver-oauth`, `beaver-sdk`)**: Independent optional capability packs (AI assistant, voice/video calls, social Moments, admin panel, open platform & OAuth, observability, etc.). Core IM runs completely normally without deploying or enabling them.
+
 ### 🎯 Core Features
 
-- 🆓 **Open Source & Free** - Apache-2.0 license, commercial use allowed
+- 🆓 **Open Source & Free** - MIT license, commercial use allowed
 - 🔏 **Private Deployment** - Complete data autonomy and control
 - 🆚 **Message Delivery Guarantee** - TCP + ACK mechanism ensures message delivery
 - 🔐 **Content Security** - End-to-end encrypted transmission
@@ -47,10 +52,10 @@ Beaver IM is a lightweight, high-performance, and security-focused open-source i
 
 ### 🏗️ Technical Architecture
 
-- **Backend**: Go + go-zero microservices framework
-- **Mobile**: uni-app + Vue 3 + TypeScript
+- **Backend**: Go (`1.26.8`) + go-zero (`v1.7.4`) microservices framework
+- **Mobile**: Flutter + Dart
 - **Desktop**: Electron + Vue 3 + TypeScript
-- **Admin Panel**: Vue 3 + Element Plus + TypeScript
+- **Admin & Portals**: Vue 3 + Element Plus + TypeScript
 - **Documentation**: VitePress + Vue 3
 
 ## 🌐 Official Links
@@ -62,14 +67,26 @@ Beaver IM is a lightweight, high-performance, and security-focused open-source i
 
 ## 🔗 Related Projects
 
+### Core Closed Loop (Standalone Complete IM)
+
 | Project | Repository | Description |
 |---------|------------|-------------|
-| **beaver-server** | [GitHub](https://github.com/wsrh8888/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | Backend microservices |
-| **beaver-flutter** | [GitHub](https://github.com/wsrh8888/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | Mobile (Flutter, recommended) |
-| **beaver-desktop** | [GitHub](https://github.com/wsrh8888/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | Desktop (Electron) |
-| **beaver-manager** | [GitHub](https://github.com/wsrh8888/beaver-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-manager) | Admin management system |
-| **beaver-open** | [GitHub](https://github.com/wsrh8888/beaver-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-open) | Open platform |
-| **beaver-oauth** | [GitHub](https://github.com/wsrh8888/beaver-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-oauth) | OAuth authorization |
+| **beaver-server** | [GitHub](https://github.com/beaver-im/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | Core backend microservices (standalone complete IM closed loop) |
+| **beaver-flutter** | [GitHub](https://github.com/beaver-im/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | Core mobile client (Flutter, recommended) |
+| **beaver-desktop** | [GitHub](https://github.com/beaver-im/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | Core desktop client (Electron) |
+
+### Optional Value-Added Services & Ecosystem (Deploy on Demand)
+
+| Project | Repository | Description |
+|---------|------------|-------------|
+| **beaver-server-package** | [GitHub](https://github.com/beaver-im) | Independent optional backend services (`ai`, `backend`, `call`, `observability`, `online`, `open`, `social`) |
+| **beaver-desktop-package** | [GitHub](https://github.com/beaver-im) | Independent optional desktop capability packs (`beaver-desktop-ai`, `beaver-desktop-online`) |
+| **beaver-manager** | [GitHub](https://github.com/beaver-im/beaver-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-manager) | Admin management panel (pairs with `beaver-server-backend`) |
+| **beaver-open** | [GitHub](https://github.com/beaver-im/beaver-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-open) | Open platform portal (pairs with `beaver-server-open`) |
+| **beaver-oauth** | [GitHub](https://github.com/beaver-im/beaver-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-oauth) | OAuth authorization portal (pairs with `beaver-server-open`) |
+| **beaver-sdk** | [GitHub](https://github.com/beaver-im/beaver-sdk) | OpenClaw / JS SDK (optional developer integration suite) |
+| **beaver-docs** | [GitHub](https://github.com/beaver-im/beaver-docs) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-docs) | Official documentation & deployment guides (this repo) |
+
 ## 📚 Documentation & Help
 
 - 📖 **Detailed Documentation**: [Beaver IM Documentation](https://wsrh8888.github.io/beaver-docs/)
