@@ -139,6 +139,7 @@ export default defineConfig({
       { text: '开放平台', link: '/open/' },
       { text: 'SDK', link: '/sdk/' },
       // { text: '价格', link: '/commercial/' },
+      { text: '推广产物', link: '/promotion/' },
       { text: '捐献鸣谢', link: '/donors/' },
       { text: '关于', link: '/community/' },
     ],
@@ -453,6 +454,47 @@ export default defineConfig({
           items: [
             { text: '版权与二开说明', link: '/community/license' },
             { text: '免责声明', link: '/community/disclaimer' }
+          ]
+        }
+      ],
+
+      '/promotion/': [
+        {
+          text: '推广产物',
+          items: [
+            { text: '总览', link: '/promotion/' }
+          ]
+        },
+        {
+          text: '推广文章（CSDN）',
+          items: [
+            { text: '文章目录', link: '/promotion/01-articles/' },
+            { text: '2.1 发布与功能总览', link: '/promotion/01-articles/01-海狸IM-2.1-发布与功能总览' },
+            { text: '上手一周：体验与不足', link: '/promotion/01-articles/02-深度体验海狸IM-2.0' },
+            { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/03-海狸IM-2.1-Flutter移动端介绍' },
+            { text: '整体介绍', link: '/promotion/01-articles/04-海狸IM-2.1-整体介绍' },
+            { text: 'OAuth 扫码登录全流程', link: '/promotion/01-articles/05-海狸IM-2.1-OAuth扫码登录全流程' },
+            { text: '圈子模块深讲', link: '/promotion/01-articles/06-海狸IM-2.1-圈子模块单独深讲' }
+          ]
+        }
+      ],
+
+      '/docs/09-video/': [
+        {
+          text: '视频脚本',
+          items: [
+            { text: '脚本总览', link: '/docs/09-video/' },
+            { text: '00 制作与过审规范', link: '/docs/09-video/00-制作与过审规范' },
+            { text: '01 品牌主片', link: '/docs/09-video/01-品牌主片' },
+            { text: '02 AI 数字同事', link: '/docs/09-video/02-AI数字同事' },
+            { text: '03 智能体开放平台', link: '/docs/09-video/03-智能体开放平台' },
+            { text: '04 在线协同文档', link: '/docs/09-video/04-在线协同文档' },
+            { text: '05 音视频通话', link: '/docs/09-video/05-音视频通话' },
+            { text: '06 全端覆盖与多端同步', link: '/docs/09-video/06-全端覆盖与多端同步' },
+            { text: '07 圈子与朋友圈', link: '/docs/09-video/07-圈子与朋友圈' },
+            { text: '08 私有化部署与数据安全', link: '/docs/09-video/08-私有化部署与数据安全' },
+            { text: '09 开放平台与 OAuth 接入', link: '/docs/09-video/09-开放平台与OAuth接入' },
+            { text: '10 聊天体验细节', link: '/docs/09-video/10-聊天体验细节' }
           ]
         }
       ],
