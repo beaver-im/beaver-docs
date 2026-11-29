@@ -62,7 +62,7 @@
 | --- | --- |
 | `promotion/01-articles/` | CSDN 推广文章产物（6 篇 + 清单） |
 | `promotion/02-videos/` | 视频成片与素材（如 `S01-品牌主片.mp4`），只放产出 |
-| `docs/09-video/` | 视频脚本与过审规范（10 支 + 规范 + 清单），文案归这里 |
+| `docs/09-video/` | 视频文案：抖音/B站/小红书三份产品介绍 + 小白手册 + 总览 |
 | `public/screenshots/desktop/` | 桌面端截图 |
 | `public/screenshots/mobile/` | 移动端截图 |
 | `public/screenshots/flutter/` | Flutter 端截图 |

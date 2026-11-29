@@ -483,18 +483,18 @@ export default defineConfig({
         {
           text: '视频脚本',
           items: [
-            { text: '脚本总览', link: '/docs/09-video/' },
-            { text: '00 制作与过审规范', link: '/docs/09-video/00-制作与过审规范' },
-            { text: '01 品牌主片', link: '/docs/09-video/01-品牌主片' },
-            { text: '02 AI 数字同事', link: '/docs/09-video/02-AI数字同事' },
-            { text: '03 智能体开放平台', link: '/docs/09-video/03-智能体开放平台' },
-            { text: '04 在线协同文档', link: '/docs/09-video/04-在线协同文档' },
+            { text: '剧本总览', link: '/docs/09-video/' },
+            { text: '00 小白操作手册', link: '/docs/09-video/00-制作与过审规范' },
+            { text: '01 整体介绍', link: '/docs/09-video/01-整体介绍' },
+            { text: '02 私有化部署', link: '/docs/09-video/02-私有化部署' },
+            { text: '03 多端同步', link: '/docs/09-video/03-多端同步' },
+            { text: '04 在线文档', link: '/docs/09-video/04-在线文档' },
             { text: '05 音视频通话', link: '/docs/09-video/05-音视频通话' },
-            { text: '06 全端覆盖与多端同步', link: '/docs/09-video/06-全端覆盖与多端同步' },
-            { text: '07 圈子与朋友圈', link: '/docs/09-video/07-圈子与朋友圈' },
-            { text: '08 私有化部署与数据安全', link: '/docs/09-video/08-私有化部署与数据安全' },
-            { text: '09 开放平台与 OAuth 接入', link: '/docs/09-video/09-开放平台与OAuth接入' },
-            { text: '10 聊天体验细节', link: '/docs/09-video/10-聊天体验细节' }
+            { text: '06 圈子与朋友圈', link: '/docs/09-video/06-圈子与朋友圈' },
+            { text: '07 聊天细节', link: '/docs/09-video/07-聊天细节' },
+            { text: '08 开放平台', link: '/docs/09-video/08-开放平台' },
+            { text: '09 好友与群聊', link: '/docs/09-video/09-好友与群聊' },
+            { text: '10 AI 数字同事', link: '/docs/09-video/10-AI数字同事' }
           ]
         }
       ],
