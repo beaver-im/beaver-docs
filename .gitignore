@@ -182,3 +182,5 @@ coverage/
 # Documentation build artifacts
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+.video-build
+dist-verify
