@@ -119,7 +119,7 @@ features:
       <img src="/image/home/security.svg" alt="数据安全" style="width: 48px; height: 48px; display: inline-block;">
     </div>
     <h3 style="text-align: center;">数据安全</h3>
-    <p style="text-align: center;">端到端加密传输，支持私有化部署，数据完全可控</p>
+    <p style="text-align: center;">传输层加密（TLS），支持私有化部署，数据完全可控</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon" style="display: flex; justify-content: center; align-items: center;">
