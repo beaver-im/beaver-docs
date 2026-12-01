@@ -21,6 +21,8 @@
     "public/logo.png",
     "promotion/README.md",
     "promotion/01-articles/README.md",
+    "promotion/01-articles/3.0/01-海狸IM-3.0-发布与功能总览.md",
+    "promotion/01-articles/3.0/02-海狸IM-3.0-架构分解.md",
     "promotion/02-videos/S01-品牌主片.mp4",
     "docs/09-video/README.md",
     "docs/09-video/00-制作与过审规范.md"
@@ -34,7 +36,8 @@
     "06-promotion",
     "07-build",
     "08-facts",
-    "09-video"
+    "09-video",
+    "10-content"
   ],
   "chapters": [
     "01-site/README.md",
@@ -75,7 +78,27 @@
     "09-video/07-聊天细节.md",
     "09-video/08-开放平台.md",
     "09-video/09-好友与群聊.md",
-    "09-video/10-AI数字同事.md"
+    "09-video/10-AI数字同事.md",
+    "10-content/README.md",
+    "10-content/01-内容战略.md",
+    "10-content/02-文档架构与写作规范.md",
+    "10-content/03-选题库.md",
+    "10-content/04-百日计划.md",
+    "10-content/05-模板/README.md",
+    "10-content/05-模板/功能介绍模板.md",
+    "10-content/06-文章/README.md",
+    "10-content/06-文章/3.0/README.md",
+    "10-content/06-文章/3.0/001-一个IM装下团队所有协作.md",
+    "10-content/06-文章/3.0/002-海狸IM-3.0-架构分解.md",
+    "10-content/06-文章/3.0/003-群里贴代码还在发截图-Markdown消息.md",
+    "10-content/08-发布稿规范.md",
+    "10-content/09-百篇大纲.md",
+    "10-content/10-三平台发布适配.md",
+    "10-content/05-模板/发布稿模板.md",
+    "10-content/07-写作底稿/README.md",
+    "10-content/07-写作底稿/3.0/00-fact-cards/FC-001-海狸IM总览.md",
+    "10-content/07-写作底稿/3.0/02-assets/README.md",
+    "10-content/07-写作底稿/3.0/03-publish-log/README.md"
   ],
   "configLinks": [
     "/guide/",

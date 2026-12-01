@@ -135,7 +135,7 @@ fix: 修复文档死链
 
 ## 🆘 获取帮助
 
-- **Issues**: [GitHub Issues](https://github.com/wsrh8888/beaver-docs/issues)
+- **Issues**: [GitHub Issues](https://github.com/beaver-im/beaver-docs/issues)
 - **Email**: [751135385@qq.com](mailto:751135385@qq.com)
 - **QQ 群**: [1013328597](https://qm.qq.com/q/82rbf7QBzO)
 

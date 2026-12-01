@@ -2,19 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -42,7 +42,7 @@
 - **开源免费**：MIT 协议开源，个人学习、闭源自用商用及二次开源均可免费
 - **私有化部署**：核心服务独立闭环，数据完全自主控制
 - **消息必达**：WebSocket + ACK 机制与 `datasync` 增量同步保证消息送达
-- **内容安全**：网关 JWT 验签 + ES256 断言与 S2S 机器票隔离
+- **内容安全**：网关 JWT 验签 + ES256 断言与 S2S Token隔离
 - **永久存储**：服务端持久化与客户端本地库协同存储
 - **多端同步**：支持移动端、桌面端实时增量同步
 - **全平台与可选扩展**：覆盖 Android、iOS、Windows、macOS、Linux、Web，按需选配 AI、通话、在线文档、社交圈子、开放平台与可观测性增值服务
@@ -58,9 +58,9 @@
 
 ## 官方地址
 
-- **详细文档**：[https://wsrh8888.github.io/beaver-docs/](https://wsrh8888.github.io/beaver-docs/)
+- **详细文档**：[https://beaver-im.github.io/beaver-docs/](https://beaver-im.github.io/beaver-docs/)
 - **视频教程**：[B站频道](https://space.bilibili.com/269553626/lists)
-- **体验包下载**：[海狸 IM Android 体验包](https://github.com/wsrh8888/beaver-docs/releases/download/lastest/latest.apk)
+- **体验包下载**：[海狸 IM Android 体验包](https://github.com/beaver-im/beaver-docs/releases/download/lastest/latest.apk)
 - **QQ群**：[1013328597](https://qm.qq.com/q/82rbf7QBzO)
 
 ## 相关项目
@@ -82,9 +82,9 @@
 
 ## 文档与帮助
 
-- **详细文档**：[Beaver IM 文档](https://wsrh8888.github.io/beaver-docs/)
+- **详细文档**：[Beaver IM 文档](https://beaver-im.github.io/beaver-docs/)
 - **视频教程**：[B站教程](https://www.bilibili.com/video/BV1HrrKYeEB4/)
-- **体验包下载**：[海狸 IM Android 体验包](https://github.com/wsrh8888/beaver-docs/releases/download/lastest/latest.apk)
+- **体验包下载**：[海狸 IM Android 体验包](https://github.com/beaver-im/beaver-docs/releases/download/lastest/latest.apk)
 - **QQ群**：
   - [1013328597](https://qm.qq.com/q/82rbf7QBzO) - 群一
   - [1044762885](https://qm.qq.com/q/82rbf7QBzO) - 群二
@@ -120,5 +120,5 @@
 - 无论是否付费，不得删除或篡改 `LICENSE`
 
 完整免责与署名要求：[LEGAL.md](LEGAL.md)<br>
-商业授权产品线与报价：[版权与商业授权](https://wsrh8888.github.io/beaver-docs/community/license.html)<br>
+商业授权产品线与报价：[版权与商业授权](https://beaver-im.github.io/beaver-docs/community/license.html)<br>
 联系：[751135385@qq.com](mailto:751135385@qq.com)

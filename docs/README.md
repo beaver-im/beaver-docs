@@ -2,19 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -49,6 +49,7 @@
 - **第一次接手**：第 1 章看站点全貌 → 第 2 章决定内容放哪 → 第 3、4 章学会写和挂导航 → 第 7 章验证。
 - **加一篇产品文档**：第 2 章定位置 → 第 3 章写 → 第 4 章挂导航 → 第 7 章构建。
 - **加推广产物**：第 6 章 → 第 8 章事实边界；视频脚本正文看第 9 章。
+- **批量写技术文章**：第 10 章——先读 10.1 定定位，10.2 填事实卡与去 AI 清单，10.3 选题，10.4 排期，10.5 复制模板。
 - **AI 接手**：只打开相关章节，本书不是每次全量注入的提示词。
 
 ## 全书目录
@@ -101,6 +102,20 @@
    - [脚本总览](09-video/README.md)、00 小白操作手册、01–10 共 10 条独立脚本（每条视频一份，三平台通用）。
    - 2026-11-29 定稿：一条视频 = 一份脚本，按产品卖点各讲一件事，30 秒；同一条视频三个平台发一样的内容。
    - 渲染成片放 `promotion/02-videos/`，不在此目录。
+
+10. [内容策略与批量写作规范](10-content/)
+    - 面向 CSDN / 公众号 / 小红书的内容策略、去 AI 写作规范、选题库与 100 天计划（维护者元文档，不进导航）。
+    - [10.1 内容战略](10-content/01-内容战略.md)
+    - [10.2 文档架构与写作规范](10-content/02-文档架构与写作规范.md)
+    - [10.3 选题库](10-content/03-选题库.md)
+    - [10.4 百日计划](10-content/04-百日计划.md)
+    - [10.5 模板](10-content/05-模板/README.md)（事实卡 + 三平台文章 + 发布记录）
+    - [10.6 文章](10-content/06-文章/README.md)（**写出来的文章，点开标题就是给读者看的正文**）
+    - [10.7 写作底稿](10-content/07-写作底稿/README.md)（事实卡 / 配图 / 发布记录，过程文档不对外）
+    - [10.8 发布稿规范](10-content/08-发布稿规范.md)（怎么写能发出去的文章：标题/开篇/配图/结尾，落地点）
+    - [10.9 题目池](10-content/09-百篇大纲.md)（100 题清单，按 001→100 顺序挨着发）
+    - [10.10 三平台发布适配](10-content/10-三平台发布适配.md)（正文锁死一字不动，只换标题/简介/标签/封面/置顶评论）
+    - 事实锚点来自真实代码；对外表述受[第 8 章](08-facts/)约束，发布前过[过审规范](../09-video/00-制作与过审规范.md)。
 
 ## 规则的含义与维护
 

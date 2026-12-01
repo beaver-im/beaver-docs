@@ -20,7 +20,7 @@ export default defineConfig({
 
   // 生成网站地图
   sitemap: {
-    hostname: 'https://wsrh8888.github.io/beaver-docs/'
+    hostname: 'https://beaver-im.github.io/beaver-docs/'
   },
 
   head: [
@@ -50,7 +50,7 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: '海狸IM - 开源企业级即时通讯系统' }],
     ['meta', { property: 'og:description', content: '轻量级、高性能、重安全的开源IM系统，支持私有化部署，全平台覆盖，消息必达，永久存储' }],
-    ['meta', { property: 'og:url', content: 'https://wsrh8888.github.io/beaver-docs/' }],
+    ['meta', { property: 'og:url', content: 'https://beaver-im.github.io/beaver-docs/' }],
     ['meta', { property: 'og:site_name', content: '海狸IM官方文档' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
 
@@ -79,7 +79,7 @@ export default defineConfig({
         "operatingSystem": "Windows, macOS, Linux, iOS, Android, Web",
         "description": "海狸IM是一款支持私有化部署的开源IM聊天软件。基于go-zero + uni-app + Electron构建，为企业和开发者提供安全、可靠、全平台的即时通讯解决方案。",
         "keywords": "IM, 开源IM, 即时通讯, 私有化部署, 聊天软件, go-zero IM, self-hosted chat",
-        "url": "https://wsrh8888.github.io/beaver-docs/",
+        "url": "https://beaver-im.github.io/beaver-docs/",
         "author": {
           "@type": "Organization",
           "name": "海狸IM团队"
@@ -259,7 +259,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: '服务端源码', link: 'https://github.com/wsrh8888/beaver-server' }
+            { text: '服务端源码', link: 'https://github.com/beaver-im/beaver-server' }
           ]
         },
         {
@@ -290,7 +290,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'Flutter 源码', link: 'https://github.com/wsrh8888/beaver-flutter' }
+            { text: 'Flutter 源码', link: 'https://github.com/beaver-im/beaver-flutter' }
           ]
         }
       ],
@@ -307,7 +307,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'uniapp 源码', link: 'https://github.com/wsrh8888/beaver-mobile' }
+            { text: 'uniapp 源码', link: 'https://github.com/beaver-im/beaver-uniapp' }
           ]
         }
       ],
@@ -332,7 +332,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'PC端源码', link: 'https://github.com/wsrh8888/beaver-desktop.git' }
+            { text: 'PC端源码', link: 'https://github.com/beaver-im/beaver-desktop.git' }
           ]
         }
       ],
@@ -356,7 +356,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: '后台系统', link: 'https://github.com/wsrh8888/beaver-manager' }
+            { text: '后台系统', link: 'https://github.com/beaver-im/beaver-web-manager' }
           ]
         }
       ],
@@ -396,7 +396,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: '开放平台源码', link: 'https://github.com/wsrh8888/beaver-open' }
+            { text: '开放平台源码', link: 'https://github.com/beaver-im/beaver-web-open' }
           ]
         }
       ],
@@ -427,7 +427,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'beaver-oauth', link: 'https://github.com/wsrh8888/beaver-oauth' }
+            { text: 'beaver-oauth', link: 'https://github.com/beaver-im/beaver-web-oauth' }
           ]
         }
       ],
@@ -469,12 +469,14 @@ export default defineConfig({
           text: '推广文章（CSDN）',
           items: [
             { text: '文章目录', link: '/promotion/01-articles/' },
-            { text: '2.1 发布与功能总览', link: '/promotion/01-articles/01-海狸IM-2.1-发布与功能总览' },
-            { text: '上手一周：体验与不足', link: '/promotion/01-articles/02-深度体验海狸IM-2.0' },
-            { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/03-海狸IM-2.1-Flutter移动端介绍' },
-            { text: '整体介绍', link: '/promotion/01-articles/04-海狸IM-2.1-整体介绍' },
-            { text: 'OAuth 扫码登录全流程', link: '/promotion/01-articles/05-海狸IM-2.1-OAuth扫码登录全流程' },
-            { text: '圈子模块深讲', link: '/promotion/01-articles/06-海狸IM-2.1-圈子模块单独深讲' }
+            { text: '3.0 发布了：核心闭环 + 按需增值', link: '/promotion/01-articles/3.0/01-海狸IM-3.0-发布与功能总览' },
+            { text: '3.0 架构分解', link: '/promotion/01-articles/3.0/02-海狸IM-3.0-架构分解' },
+            { text: '2.1 发布与功能总览', link: '/promotion/01-articles/2.1/01-海狸IM-2.1-发布与功能总览' },
+            { text: '上手一周：体验与不足', link: '/promotion/01-articles/2.1/02-深度体验海狸IM-2.0' },
+            { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/2.1/03-海狸IM-2.1-Flutter移动端介绍' },
+            { text: '整体介绍', link: '/promotion/01-articles/2.1/04-海狸IM-2.1-整体介绍' },
+            { text: 'OAuth 扫码登录全流程', link: '/promotion/01-articles/2.1/05-海狸IM-2.1-OAuth扫码登录全流程' },
+            { text: '圈子模块深讲', link: '/promotion/01-articles/2.1/06-海狸IM-2.1-圈子模块单独深讲' }
           ]
         }
       ],
@@ -512,7 +514,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/wsrh8888/beaver-server' }
+      { icon: 'github', link: 'https://github.com/beaver-im/beaver-server' }
     ],
 
     footer: {
@@ -525,7 +527,7 @@ export default defineConfig({
     },
 
     editLink: {
-      pattern: 'https://github.com/wsrh8888/beaver-docs/edit/main/:path',
+      pattern: 'https://github.com/beaver-im/beaver-docs/edit/main/:path',
       text: '在 GitHub 上编辑此页面'
     },
 

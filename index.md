@@ -21,7 +21,7 @@ hero:
       link: /demo
     - theme: alt  
       text: GitHub
-      link: https://github.com/wsrh8888/beaver-server
+      link: https://github.com/beaver-im/beaver-server
 
 features:
   - icon:
@@ -61,19 +61,19 @@ features:
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -177,7 +177,7 @@ features:
     </div>
     <p style="text-align: center;">Go 微服务后端，基于 go-zero 框架</p>
     <div class="repo-links">
-      <a href="https://github.com/wsrh8888/beaver-server" target="_blank" class="repo-link github">GitHub</a>
+      <a href="https://github.com/beaver-im/beaver-server" target="_blank" class="repo-link github">GitHub</a>
       <a href="https://gitee.com/dawwdadfrf/beaver-server" target="_blank" class="repo-link gitee">Gitee</a>
     </div>
   </div>
@@ -189,7 +189,7 @@ features:
     </div>
     <p style="text-align: center;">Flutter 跨平台移动端应用</p>
     <div class="repo-links">
-      <a href="https://github.com/wsrh8888/beaver-flutter" target="_blank" class="repo-link github">GitHub</a>
+      <a href="https://github.com/beaver-im/beaver-flutter" target="_blank" class="repo-link github">GitHub</a>
       <a href="https://gitee.com/dawwdadfrf/beaver-flutter" target="_blank" class="repo-link gitee">Gitee</a>
     </div>
   </div>
@@ -201,7 +201,7 @@ features:
     </div>
     <p style="text-align: center;">Electron 跨平台桌面端应用</p>
     <div class="repo-links">
-      <a href="https://github.com/wsrh8888/beaver-desktop" target="_blank" class="repo-link github">GitHub</a>
+      <a href="https://github.com/beaver-im/beaver-desktop" target="_blank" class="repo-link github">GitHub</a>
       <a href="https://gitee.com/dawwdadfrf/beaver-desktop" target="_blank" class="repo-link gitee">Gitee</a>
     </div>
   </div>
@@ -227,7 +227,7 @@ features:
       <div class="community-info">
         <strong>开源协作</strong>
       </div>
-      <a href="https://github.com/wsrh8888/beaver-server/issues" target="_blank" class="community-btn">参与讨论</a>
+      <a href="https://github.com/beaver-im/beaver-server/issues" target="_blank" class="community-btn">参与讨论</a>
     </div>
   </div>
 </div>

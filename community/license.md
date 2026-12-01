@@ -6,19 +6,19 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -46,13 +46,13 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 
 | 仓库 | 地址 | 说明 |
 | --- | --- | --- |
-| **beaver-server** | [GitHub](https://github.com/wsrh8888/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | 服务端 |
-| **beaver-desktop** | [GitHub](https://github.com/wsrh8888/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | 桌面端 |
-| **beaver-flutter** | [GitHub](https://github.com/wsrh8888/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | 移动端 |
+| **beaver-server** | [GitHub](https://github.com/beaver-im/beaver-server) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-server) | 服务端 |
+| **beaver-desktop** | [GitHub](https://github.com/beaver-im/beaver-desktop) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-desktop) | 桌面端 |
+| **beaver-flutter** | [GitHub](https://github.com/beaver-im/beaver-flutter) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-flutter) | 移动端 |
 | **beaver-web-manager** | [GitHub](https://github.com/beaver-im/beaver-web-manager) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-manager) | 管理后台 |
 | **beaver-web-open** | [GitHub](https://github.com/beaver-im/beaver-web-open) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-open) | 开放平台 |
 | **beaver-web-oauth** | [GitHub](https://github.com/beaver-im/beaver-web-oauth) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-web-oauth) | OAuth 授权登录 |
-| **beaver-docs** | [GitHub](https://github.com/wsrh8888/beaver-docs) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-docs) | 文档站 |
+| **beaver-docs** | [GitHub](https://github.com/beaver-im/beaver-docs) \| [Gitee](https://gitee.com/dawwdadfrf/beaver-docs) | 文档站 |
 
 ---
 
@@ -94,9 +94,9 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 海狸 IM (Beaver IM)
 
 本项目使用的开源项目：
-- beaver-server   服务端    https://github.com/wsrh8888/beaver-server
-- beaver-desktop  桌面端    https://github.com/wsrh8888/beaver-desktop
-- beaver-flutter  移动端    https://github.com/wsrh8888/beaver-flutter
+- beaver-server   服务端    https://github.com/beaver-im/beaver-server
+- beaver-desktop  桌面端    https://github.com/beaver-im/beaver-desktop
+- beaver-flutter  移动端    https://github.com/beaver-im/beaver-flutter
 - beaver-manager  管理后台  https://github.com/beaver-im/beaver-web-manager
 （用到 open / oauth / docs 等，同样必须列出）
 ```
@@ -286,7 +286,7 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 
 - 邮箱：[751135385@qq.com](mailto:751135385@qq.com)
 - QQ 交流群：[社区交流](/community/)（群内私信管理员 / 作者）
-- GitHub：[beaver-server Issues](https://github.com/wsrh8888/beaver-server/issues)
+- GitHub：[beaver-server Issues](https://github.com/beaver-im/beaver-server/issues)
 
 ---
 

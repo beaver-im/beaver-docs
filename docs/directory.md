@@ -2,19 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -60,9 +60,10 @@
 
 | 路径 | 作用 |
 | --- | --- |
-| `promotion/01-articles/` | CSDN 推广文章产物（6 篇 + 清单） |
+| `promotion/01-articles/` | CSDN 推广文章产物，按版本分目录：`3.0/`（当前）/ `2.1/`（历史存档）+ 清单 |
 | `promotion/02-videos/` | 视频成片与素材（如 `S01-品牌主片.mp4`），只放产出 |
 | `docs/09-video/` | 视频文案：抖音/B站/小红书三份产品介绍 + 小白手册 + 总览 |
+| `docs/10-content/` | 内容策略与批量写作规范：战略 / 规范 / 选题库 / 百日计划 / 模板 / **文章（06）** / 写作底稿（07） |
 | `public/screenshots/desktop/` | 桌面端截图 |
 | `public/screenshots/mobile/` | 移动端截图 |
 | `public/screenshots/flutter/` | Flutter 端截图 |

@@ -2,19 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 
   beaver-docs-header-v1
 -->
@@ -60,9 +60,9 @@ Modular architecture (Core Closed Loop vs. Optional Value-Added Services):
 
 ## Official Links
 
-- **Detailed Documentation**: [https://wsrh8888.github.io/beaver-docs/](https://wsrh8888.github.io/beaver-docs/)
+- **Detailed Documentation**: [https://beaver-im.github.io/beaver-docs/](https://beaver-im.github.io/beaver-docs/)
 - **Video Tutorials**: [Bilibili Channel](https://space.bilibili.com/269553626/lists)
-- **Download Experience Package**: [Beaver IM Android Experience Package](https://github.com/wsrh8888/beaver-docs/releases/download/lastest/latest.apk)
+- **Download Experience Package**: [Beaver IM Android Experience Package](https://github.com/beaver-im/beaver-docs/releases/download/lastest/latest.apk)
 - **QQ Groups**: [1013328597](https://qm.qq.com/q/82rbf7QBzO)
 
 ## Related Projects
@@ -89,9 +89,9 @@ Modular architecture (Core Closed Loop vs. Optional Value-Added Services):
 
 ## Documentation & Help
 
-- **Detailed Documentation**: [Beaver IM Documentation](https://wsrh8888.github.io/beaver-docs/)
+- **Detailed Documentation**: [Beaver IM Documentation](https://beaver-im.github.io/beaver-docs/)
 - **Video Tutorials**: [Bilibili Tutorials](https://www.bilibili.com/video/BV1HrrKYeEB4/)
-- **Download Experience Package**: [Beaver IM Android Experience Package](https://github.com/wsrh8888/beaver-docs/releases/download/lastest/latest.apk)
+- **Download Experience Package**: [Beaver IM Android Experience Package](https://github.com/beaver-im/beaver-docs/releases/download/lastest/latest.apk)
 - **QQ Groups**:
   - [1013328597](https://qm.qq.com/q/82rbf7QBzO) - Group 1
   - [1044762885](https://qm.qq.com/q/82rbf7QBzO) - Group 2
@@ -127,5 +127,5 @@ Summary:
 - Do not delete or alter `LICENSE`, whether paid or free
 
 Full disclaimer & attribution: [LEGAL.md](LEGAL.md)<br>
-Commercial product lines & pricing: [Copyright & Commercial Licensing](https://wsrh8888.github.io/beaver-docs/community/license.html)<br>
+Commercial product lines & pricing: [Copyright & Commercial Licensing](https://beaver-im.github.io/beaver-docs/community/license.html)<br>
 Contact: [751135385@qq.com](mailto:751135385@qq.com)
