@@ -2,21 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
 
 # 价格
@@ -214,7 +212,7 @@
 答：开源版提供社区支持，付费版本提供专业技术支持。
 
 **问：如何获取开源版源码？**
-答：开源版源码可直接从GitHub仓库获取：[beaver-server](https://github.com/wsrh8888/beaver-server)、[beaver-mobile](https://github.com/wsrh8888/beaver-mobile)、[beaver-desktop](https://github.com/wsrh8888/beaver-desktop)
+答：开源版源码可直接从GitHub仓库获取：[beaver-server](https://github.com/beaver-im/beaver-server)、[beaver-mobile](https://github.com/beaver-im/beaver-mobile)、[beaver-desktop](https://github.com/beaver-im/beaver-desktop)
 
 **问：源码是否包含后门或监控代码？**
 答：我们承诺交付的源码均为纯净代码，不包含任何后门、监控或恶意逻辑。所有代码均可自由审查和修改。
@@ -227,7 +225,7 @@
 如需了解更多详情或进行购买，请通过以下方式联系我们：
 
 - **QQ交流群**：1013328597
-- **GitHub**：[beaver-server](https://github.com/wsrh8888/beaver-server)
+- **GitHub**：[beaver-server](https://github.com/beaver-im/beaver-server)
 
 ---
 

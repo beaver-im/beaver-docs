@@ -2,9 +2,7 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
-
-  beaver-docs-header-v1
+  https://github.com/beaver-im/beaver-docs
 -->
 
 # 4 导航与侧栏

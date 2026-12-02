@@ -2,7 +2,7 @@
  * Copyright (c) 2024-2026 Beaver IM Team
  * SPDX-License-Identifier: MIT
  * Project: beaver-docs
- * https://github.com/wsrh8888/beaver-docs
+ * https://github.com/beaver-im/beaver-docs
  *
  * 批量为文档站 .md / .ts / .vue / .js 添加或更新文件头版权注释（中英双语）。
  * 用法（仓库根目录）: node scripts/add-copyright-header.mjs
@@ -17,9 +17,8 @@ const __dirname = path.dirname(__filename)
 const repoRoot = path.resolve(__dirname, '..')
 
 const MARKER = 'SPDX-License-Identifier: MIT'
-const HEADER_VERSION = 'beaver-docs-header-v1'
 const PROJECT = 'beaver-docs'
-const REPO_URL = 'https://github.com/wsrh8888/beaver-docs'
+const REPO_URL = 'https://github.com/beaver-im/beaver-docs'
 
 const TS_HEADER = `/**
  * Copyright (c) 2024-2026 Beaver IM Team
@@ -31,15 +30,13 @@ const TS_HEADER = `/**
  * 本文件为海狸 IM（Beaver IM）开源项目源代码。
  * 版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
  * 禁止删除、篡改或替换本文件头部版权与许可声明。
- * 使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+ * 使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
  *
  * English:
  * This file is part of the Beaver IM open-source project.
  * Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
  * Do not remove, alter, or replace this copyright and license header.
- * Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
- *
- * ${HEADER_VERSION}
+ * Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
  */
 
 `
@@ -54,15 +51,13 @@ const MD_HEADER = `<!--
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
-
-  ${HEADER_VERSION}
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
 
 `
@@ -101,8 +96,9 @@ function isOurHeader(content) {
   return head.includes(MARKER) || /Copyright\s*\(c\)\s*20\d{2}.*Beaver/i.test(head)
 }
 
-function hasCurrentVersion(content) {
-  return content.slice(0, 1600).includes(HEADER_VERSION)
+function hasCurrentHeader(content) {
+  const head = content.slice(0, 1600)
+  return head.includes(MARKER) && head.includes(`Project: ${PROJECT}`)
 }
 
 function stripExistingMdHeader(body) {
@@ -141,7 +137,7 @@ function stripExistingTsHeader(content) {
 }
 
 function injectHeader(filePath, content) {
-  if (hasCurrentVersion(content)) return null
+  if (hasCurrentHeader(content)) return null
   const ext = path.extname(filePath)
 
   if (ext === '.md') {

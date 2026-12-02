@@ -2,21 +2,19 @@
   Copyright (c) 2024-2026 Beaver IM Team
   SPDX-License-Identifier: MIT
   Project: beaver-docs
-  https://github.com/wsrh8888/beaver-docs
+  https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
   版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
-  使用与商业授权说明：https://wsrh8888.github.io/beaver-docs/community/license.html
+  使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
-  Usage & commercial licensing: https://wsrh8888.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
+  Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
 
 # 术语表
@@ -38,7 +36,7 @@
 | 内容目录 | 站点根下直接被 VitePress 编译成页面的目录；与 `docs/`（元文档）区分 |
 | 静态资源 | `public/` 下文件，构建时原样拷到站点根，可用绝对路径引用（如 `/logo.png`） |
 | 截图基准 | `public/screenshots/{desktop,mobile,flutter,manager,open}/`；产物里写相对该目录的路径 |
-| 版权头 | `scripts/add-copyright-header.mjs` 注入的 HTML 注释（`.md`）或块注释（代码），带 `beaver-docs-header-v1` 标记 |
+| 版权头 | `scripts/add-copyright-header.mjs` 注入的 HTML 注释（`.md`）或块注释（代码），带 `SPDX-License-Identifier: MIT` 行 |
 | 过审规范 | `docs/09-video/00-制作与过审规范.md`：极限词、私域导流、AI 声明、截图打码规则 |
 | 事实边界 | 代码未证实、不得写成已实现的能力清单，见[第 8 章](08-facts/) |
 | 视频脚本 | `docs/09-video/NN-xxx.md`：逐秒分镜（旁白 + 截图 + 字幕 + 标题/标签） |
