@@ -475,6 +475,8 @@ export default defineConfig({
             { text: '3.0 数据主权的三笔账', link: '/promotion/01-articles/3.0/04-海狸IM-3.0-数据主权的三笔账' },
             { text: '3.0 一个客户端的全景', link: '/promotion/01-articles/3.0/05-海狸IM-3.0-一个客户端的全景' },
             { text: '3.0 和微信钉钉飞书的区别', link: '/promotion/01-articles/3.0/06-海狸IM-3.0-和微信钉钉飞书的区别' },
+            { text: '3.0 开源 IM 怎么选', link: '/promotion/01-articles/3.0/07-海狸IM-3.0-开源IM怎么选' },
+            { text: '3.0 桌面端界面走一遍', link: '/promotion/01-articles/3.0/08-海狸IM-3.0-桌面端界面走一遍' },
             { text: '2.1 发布与功能总览', link: '/promotion/01-articles/2.1/01-海狸IM-2.1-发布与功能总览' },
             { text: '上手一周：体验与不足', link: '/promotion/01-articles/2.1/02-深度体验海狸IM-2.0' },
             { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/2.1/03-海狸IM-2.1-Flutter移动端介绍' },
