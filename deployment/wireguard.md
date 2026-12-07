@@ -27,7 +27,7 @@
 | B | `203.0.113.12` | `10.66.0.12` |
 | C | `203.0.113.13` | `10.66.0.13` |
 
-## Ubuntu / Debian
+## Ubuntu / Debian {#ubuntu}
 
 ### 1. 安装
 
@@ -83,7 +83,7 @@ chmod 600 /etc/wireguard/wg0.conf
 systemctl enable --now wg-quick@wg0
 ```
 
-## CentOS 7
+## CentOS 7 {#centos7}
 
 内核 3.10 无 WireGuard 模块，需 DKMS 编译。
 

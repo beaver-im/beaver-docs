@@ -241,7 +241,9 @@ export default defineConfig({
         {
           text: '多机组网',
           items: [
-            { text: 'WireGuard 内网互联', link: '/deployment/wireguard' }
+            { text: '概述', link: '/deployment/wireguard' },
+            { text: 'Ubuntu / Debian', link: '/deployment/wireguard#ubuntu' },
+            { text: 'CentOS 7', link: '/deployment/wireguard#centos7' }
           ]
         }
       ],
