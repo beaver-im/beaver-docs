@@ -58,9 +58,10 @@
 
 | 路径 | 作用 |
 | --- | --- |
-| `promotion/01-articles/` | CSDN 推广文章产物（6 篇 + 清单） |
+| `promotion/01-articles/` | CSDN 推广文章产物，按版本分目录：`3.0/`（当前）/ `2.1/`（历史存档）+ 清单 |
 | `promotion/02-videos/` | 视频成片与素材（如 `S01-品牌主片.mp4`），只放产出 |
 | `docs/09-video/` | 视频文案：抖音/B站/小红书三份产品介绍 + 小白手册 + 总览 |
+| `docs/10-content/` | 内容策略与批量写作规范：战略 / 规范 / 选题库 / 百日计划 / 模板 / **文章（06）** / 写作底稿（07） |
 | `public/screenshots/desktop/` | 桌面端截图 |
 | `public/screenshots/mobile/` | 移动端截图 |
 | `public/screenshots/flutter/` | Flutter 端截图 |

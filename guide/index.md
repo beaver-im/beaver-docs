@@ -130,7 +130,7 @@
     <h3>📦 源码地址</h3>
     <ul>
       <li><a href="https://github.com/beaver-im/beaver-server" target="_blank">后端服务 (GitHub)</a></li>
-      <li><a href="https://github.com/beaver-im/beaver-mobile" target="_blank">移动端 (GitHub)</a></li>
+      <li><a href="https://github.com/beaver-im/beaver-uniapp" target="_blank">移动端 (GitHub)</a></li>
       <li><a href="https://github.com/beaver-im/beaver-desktop" target="_blank">桌面端 (GitHub)</a></li>
     </ul>
   </div>

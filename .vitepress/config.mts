@@ -38,8 +38,8 @@ export default defineConfig({
     `],
 
     // SEO Meta标签
-    ['meta', { name: 'keywords', content: 'IM聊天软件,即时通讯,私有化部署,开源IM,企业聊天,安全聊天软件,自建聊天服务器,go-lang IM,国产开源IM,企业内部沟通,团队协作工具,消息推送,实时通信,go-zero,uni-app,Electron,Vue3,TypeScript,WebSocket,端到端加密,多端同步,海狸IM' }],
-    ['meta', { name: 'description', content: '海狸IM - 轻量级、高性能、重安全的开源即时通讯系统。支持私有化部署，基于go-zero微服务架构，提供iOS、Android、Windows、macOS、Linux、Web全平台支持，消息必达，永久存储，端到端加密。' }],
+    ['meta', { name: 'keywords', content: 'IM聊天软件,即时通讯,私有化部署,开源IM,企业聊天,安全聊天软件,自建聊天服务器,go-lang IM,国产开源IM,企业内部沟通,团队协作工具,消息推送,实时通信,go-zero,uni-app,Electron,Vue3,TypeScript,WebSocket,多端同步,海狸IM' }],
+    ['meta', { name: 'description', content: '海狸IM - 轻量级、高性能、重安全的开源即时通讯系统。支持私有化部署，基于go-zero微服务架构，提供iOS、Android、Windows、macOS、Linux、Web全平台支持，消息必达，永久存储。' }],
     ['meta', { name: 'author', content: '海狸IM团队' }],
     ['meta', { name: 'robots', content: 'index,follow' }],
     ['meta', { name: 'googlebot', content: 'index,follow' }],
@@ -237,6 +237,12 @@ export default defineConfig({
           items: [
             { text: '镜像', link: '/deployment/images' }
           ]
+        },
+        {
+          text: '多机组网',
+          items: [
+            { text: 'WireGuard 内网互联', link: '/deployment/wireguard' }
+          ]
         }
       ],
 
@@ -307,7 +313,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'uniapp 源码', link: 'https://github.com/beaver-im/beaver-mobile' }
+            { text: 'uniapp 源码', link: 'https://github.com/beaver-im/beaver-uniapp' }
           ]
         }
       ],
@@ -356,7 +362,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: '后台系统', link: 'https://github.com/beaver-im/beaver-manager' }
+            { text: '后台系统', link: 'https://github.com/beaver-im/beaver-web-manager' }
           ]
         }
       ],
@@ -396,7 +402,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: '开放平台源码', link: 'https://github.com/beaver-im/beaver-open' }
+            { text: '开放平台源码', link: 'https://github.com/beaver-im/beaver-web-open' }
           ]
         }
       ],
@@ -427,7 +433,7 @@ export default defineConfig({
         {
           text: '源码地址',
           items: [
-            { text: 'beaver-oauth', link: 'https://github.com/beaver-im/beaver-oauth' }
+            { text: 'beaver-oauth', link: 'https://github.com/beaver-im/beaver-web-oauth' }
           ]
         }
       ],
@@ -469,12 +475,20 @@ export default defineConfig({
           text: '推广文章（CSDN）',
           items: [
             { text: '文章目录', link: '/promotion/01-articles/' },
-            { text: '2.1 发布与功能总览', link: '/promotion/01-articles/01-海狸IM-2.1-发布与功能总览' },
-            { text: '上手一周：体验与不足', link: '/promotion/01-articles/02-深度体验海狸IM-2.0' },
-            { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/03-海狸IM-2.1-Flutter移动端介绍' },
-            { text: '整体介绍', link: '/promotion/01-articles/04-海狸IM-2.1-整体介绍' },
-            { text: 'OAuth 扫码登录全流程', link: '/promotion/01-articles/05-海狸IM-2.1-OAuth扫码登录全流程' },
-            { text: '圈子模块深讲', link: '/promotion/01-articles/06-海狸IM-2.1-圈子模块单独深讲' }
+            { text: '3.0 发布了：核心闭环 + 按需增值', link: '/promotion/01-articles/3.0/01-海狸IM-3.0-发布与功能总览' },
+            { text: '3.0 架构分解', link: '/promotion/01-articles/3.0/02-海狸IM-3.0-架构分解' },
+            { text: '3.0 适合谁', link: '/promotion/01-articles/3.0/03-海狸IM-3.0-适合谁' },
+            { text: '3.0 数据主权的三笔账', link: '/promotion/01-articles/3.0/04-海狸IM-3.0-数据主权的三笔账' },
+            { text: '3.0 一个客户端的全景', link: '/promotion/01-articles/3.0/05-海狸IM-3.0-一个客户端的全景' },
+            { text: '3.0 和微信钉钉飞书的区别', link: '/promotion/01-articles/3.0/06-海狸IM-3.0-和微信钉钉飞书的区别' },
+            { text: '3.0 开源 IM 怎么选', link: '/promotion/01-articles/3.0/07-海狸IM-3.0-开源IM怎么选' },
+            { text: '3.0 桌面端界面走一遍', link: '/promotion/01-articles/3.0/08-海狸IM-3.0-桌面端界面走一遍' },
+            { text: '2.1 发布与功能总览', link: '/promotion/01-articles/2.1/01-海狸IM-2.1-发布与功能总览' },
+            { text: '上手一周：体验与不足', link: '/promotion/01-articles/2.1/02-深度体验海狸IM-2.0' },
+            { text: 'Flutter 移动端介绍', link: '/promotion/01-articles/2.1/03-海狸IM-2.1-Flutter移动端介绍' },
+            { text: '整体介绍', link: '/promotion/01-articles/2.1/04-海狸IM-2.1-整体介绍' },
+            { text: 'OAuth 扫码登录全流程', link: '/promotion/01-articles/2.1/05-海狸IM-2.1-OAuth扫码登录全流程' },
+            { text: '圈子模块深讲', link: '/promotion/01-articles/2.1/06-海狸IM-2.1-圈子模块单独深讲' }
           ]
         }
       ],

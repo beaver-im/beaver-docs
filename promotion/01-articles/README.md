@@ -2,10 +2,9 @@
 
 本目录用于存放海狸IM（Beaver IM）的对外推广文章，主要发布渠道为 **CSDN**。
 
-文章均基于 **官方更新公告**（`@全体成员 海狸IM2.ini`）、`beaver-docs` 文档与 `public/screenshots/` 下的真实产品截图撰写；
-配图使用相对路径引用，**发布到 CSDN 前，请将图片上传至 CSDN 图床，并把正文中的本地相对路径替换为 CSDN 返回的 URL。**
+**文章按版本号前两位分目录**：`2.1/`（历史发布稿）、`3.0/`（当前版本）。新文章写进对应版本目录。
 
-📌 图片替换速查见本文末尾「CSDN 图片替换速查」：每个端下列出图片与对应 URL，左侧为图片文件名、右侧填 CSDN 链接。
+文章均基于 **官方更新公告**、各仓 CHANGELOG / README、`beaver-docs` 文档与 `public/screenshots/` 下的真实产品截图撰写。3.0 目录的稿子已直接引用验证过的 CSDN 图床 URL，可复制发布；2.1 目录的历史稿配图见文末替换速查表。
 
 > 📌 登录能力统一表述为 **OAuth 授权码登录 + 移动端扫码确认**（由 beaver-oauth 统一授权页与开放平台支撑）。**不要使用 `auto2` 一词**——作者已确认它并非该功能的名称。
 
@@ -13,14 +12,31 @@
 
 ## 文章清单
 
+### 3.0（当前）
+
 | 序号 | 文件名 | 标题 | 角度 | 状态 |
 |------|--------|------|------|------|
-| 01 | [01-海狸IM-2.0-发布与功能总览.md](./01-海狸IM-2.1-发布与功能总览.md) | 🦫 海狸IM 2.1 正式发布：一个全平台开源即时通讯平台（私聊 / 群聊 / 音视频 / 朋友圈 / 好友 / 圈子 / 工作台） | 发布 + 功能总览（基于官方更新公告，仅桌面端截图） | ✅ 已完成 |
-| 02 | [02-深度体验海狸IM-2.0.md](./02-深度体验海狸IM-2.0.md) | 海狸IM 2.1 上手一周：部署、日常使用与真实不足 | 上手体验叙事（部署踩坑 + 日常用法 + 诚实不足；与 01 功能/技术总览错开，不重复功能清单，仅桌面端精选 12 图） | ✅ 已完成 |
-| 03 | [03-海狸IM-2.0-Flutter移动端介绍.md](./03-海狸IM-2.1-Flutter移动端介绍.md) | 海狸IM 2.1 移动端（Flutter）功能介绍：手机上也能聊、发圈、管圈子 | 移动端功能梳理（Flutter / Android+iOS，仅 Flutter 端 23 图；登录/聊天/好友/群/朋友圈/设置；与 01/02 错开） | ✅ 已完成 |
-| 04 | [04-海狸IM-2.0-整体介绍.md](./04-海狸IM-2.1-整体介绍.md) | 海狸IM 2.1 整体介绍：全端覆盖的开源 IM（桌面 / 移动 / 管理后台）与技术栈 | 产品全景 + 能力矩阵 + 技术栈（有哪些端 / 各端能力 / 技术选型；与 01/02/03 错开） | ✅ 已完成 |
-| 05 | [05-海狸IM-2.0-OAuth扫码登录全流程.md](./05-海狸IM-2.1-OAuth扫码登录全流程.md) | 海狸IM 2.1 OAuth 授权码登录 + 移动端扫码确认：一次登录到底发生了什么 | 登录技术原理（澄清「不是 auto2」；桌面端 SDK + beaver-oauth 授权页 + Flutter 扫码确认 + 后端换 token 四端协同；含第三方应用接入流程与安全要点） | ✅ 已完成 |
-| 06 | [06-海狸IM-2.0-圈子模块单独深讲.md](./06-海狸IM-2.1-圈子模块单独深讲.md) | 海狸IM 2.1 圈子模块怎么用：从建组到拉人 | 圈子模块专题（区别于群聊/朋友圈；桌面端三栏布局+建圈+发帖+三种拉人方式；Flutter 端 7 子模块代码事实；与 01-05 错开） | ✅ 已完成 |
+| 01 | [3.0/01-海狸IM-3.0-发布与功能总览.md](3.0/01-海狸IM-3.0-发布与功能总览.md) | 海狸IM 3.0 发布了：开源 IM 私有化部署，核心闭环独立可跑、功能按需加 | 发布 + 功能总览（搜索词标题 + 场景开篇；16 张已验证图床图；结尾行动号召） | ✅ 已完成 |
+| 02 | [3.0/02-海狸IM-3.0-架构分解.md](3.0/02-海狸IM-3.0-架构分解.md) | 海狸IM 3.0 架构分解：go-zero 微服务，核心独立跑、增值包按需装 | 架构专题（开篇 ASCII 架构图；9 业务域 + 网关 ES256/JWKS；两个 package 目录 6+2 可选服务；部署前算账） | ✅ 已完成 |
+| 03 | [3.0/03-海狸IM-3.0-适合谁.md](3.0/03-海狸IM-3.0-适合谁.md) | 海狸IM 3.0 适合谁：小团队、企业，还是社群 | 人群分层（小团队/企业/社群；日志走 OpenSearch；不适合谁 + 署名边界） | ✅ 已完成 |
+| 04 | [3.0/04-海狸IM-3.0-数据主权的三笔账.md](3.0/04-海狸IM-3.0-数据主权的三笔账.md) | 海狸IM 3.0 为什么要把 IM 搭在自己服务器上：数据主权的三笔账 | 价值论证（数据落哪 / 能改到什么程度 / 运维账；MIT 与署名边界） | ✅ 已完成 |
+| 05 | [3.0/05-海狸IM-3.0-一个客户端的全景.md](3.0/05-海狸IM-3.0-一个客户端的全景.md) | 海狸IM 3.0 一个客户端装下聊天、文档、音视频通话、数字伙伴：海狸 IM 全景 | 客户端体验（用户视角走一遍；开箱聊天 vs 装包才有的文档/AI/音视频；15 张图） | ✅ 已完成 |
+| 06 | [3.0/06-海狸IM-3.0-和微信钉钉飞书的区别.md](3.0/06-海狸IM-3.0-和微信钉钉飞书的区别.md) | 海狸IM 3.0 和微信、钉钉、飞书有什么不一样 | 对比文（数据归属 / 能否改码 / 谁维护；诚实写不占优的地方 + 隐性成本 + 选型建议；5 张图） | ✅ 已完成 |
+| 07 | [3.0/07-海狸IM-3.0-开源IM怎么选.md](3.0/07-海狸IM-3.0-开源IM怎么选.md) | 海狸IM 3.0 开源 IM 怎么选：在几个主流方案里的位置 | 选型文（成品 vs 底座 / 联邦与 E2EE / 端覆盖 / 二开 / 运维五个维度；给维度不下结论，摆海狸位置；4 张图） | ✅ 已完成 |
+| 08 | [3.0/08-海狸IM-3.0-桌面端界面走一遍.md](3.0/08-海狸IM-3.0-桌面端界面走一遍.md) | 海狸IM 3.0 开源 IM 桌面端长什么样：界面走一遍 | 界面走查（登录→消息→好友群→圈子→设置顺序走一遍；约 30 张已验证图；点出截图版本边界与端差异） | ✅ 已完成 |
+
+待写方向：单点功能介绍、部署实战、开放平台。
+
+### 2.1（历史存档）
+
+| 序号 | 文件名 | 标题 | 角度 | 状态 |
+|------|--------|------|------|------|
+| 01 | [2.1/01-海狸IM-2.1-发布与功能总览.md](2.1/01-海狸IM-2.1-发布与功能总览.md) | 🦫 海狸IM 2.1 正式发布：一个全平台开源即时通讯平台（私聊 / 群聊 / 音视频 / 朋友圈 / 好友 / 圈子 / 工作台） | 发布 + 功能总览（基于官方更新公告，仅桌面端截图） | ✅ 已完成 |
+| 02 | [2.1/02-深度体验海狸IM-2.0.md](2.1/02-深度体验海狸IM-2.0.md) | 海狸IM 2.1 上手一周：部署、日常使用与真实不足 | 上手体验叙事（部署踩坑 + 日常用法 + 诚实不足；与 01 功能/技术总览错开，不重复功能清单，仅桌面端精选 12 图） | ✅ 已完成 |
+| 03 | [2.1/03-海狸IM-2.1-Flutter移动端介绍.md](2.1/03-海狸IM-2.1-Flutter移动端介绍.md) | 海狸IM 2.1 移动端（Flutter）功能介绍：手机上也能聊、发圈、管圈子 | 移动端功能梳理（Flutter / Android+iOS，仅 Flutter 端 23 图；登录/聊天/好友/群/朋友圈/设置；与 01/02 错开） | ✅ 已完成 |
+| 04 | [2.1/04-海狸IM-2.1-整体介绍.md](2.1/04-海狸IM-2.1-整体介绍.md) | 海狸IM 2.1 整体介绍：全端覆盖的开源 IM（桌面 / 移动 / 管理后台）与技术栈 | 产品全景 + 能力矩阵 + 技术栈（有哪些端 / 各端能力 / 技术选型；与 01/02/03 错开） | ✅ 已完成 |
+| 05 | [2.1/05-海狸IM-2.1-OAuth扫码登录全流程.md](2.1/05-海狸IM-2.1-OAuth扫码登录全流程.md) | 海狸IM 2.1 OAuth 授权码登录 + 移动端扫码确认：一次登录到底发生了什么 | 登录技术原理（澄清「不是 auto2」；桌面端 SDK + beaver-oauth 授权页 + Flutter 扫码确认 + 后端换 token 四端协同；含第三方应用接入流程与安全要点） | ✅ 已完成 |
+| 06 | [2.1/06-海狸IM-2.1-圈子模块单独深讲.md](2.1/06-海狸IM-2.1-圈子模块单独深讲.md) | 海狸IM 2.1 圈子模块怎么用：从建组到拉人 | 圈子模块专题（区别于群聊/朋友圈；桌面端三栏布局+建圈+发帖+三种拉人方式；Flutter 端 7 子模块代码事实；与 01-05 错开） | ✅ 已完成 |
 
 ---
 
@@ -53,7 +69,7 @@
 
 ---
 
-### 一、桌面端（desktop）· 共 44 张
+### 一、桌面端（desktop）· 共 55 张
 
 **用户认证**
 
@@ -69,7 +85,7 @@
 | 聊天-消息主界面.png | https://i-blog.csdnimg.cn/direct/ec0198547eb94c0cb24806a41818ea5f.png |
 | 聊天-语音.png | https://i-blog.csdnimg.cn/direct/5ad664804b9f4160b358f9052006cc97.png |
 | 聊天-Markdown消息.png | https://i-blog.csdnimg.cn/direct/db12a6d34b714ad5af60dde619169369.png |
-| 聊天-图片预览.jpg | https://i-blog.csdnimg.cn/direct/76a6d09f6c4a465e9bc3732dfce495e8.png |
+| 聊天-图片预览.png | https://i-blog.csdnimg.cn/direct/76a6d09f6c4a465e9bc3732dfce495e8.png |
 | 聊天-视频预览.png | https://i-blog.csdnimg.cn/direct/57a84935a454487b9c4dbce602e9b07c.png |
 | 聊天-私聊详情.png | https://i-blog.csdnimg.cn/direct/2a944fe2788240fabb6ed3f26d36a5b7.png |
 | 表情-表情商店.png | https://i-blog.csdnimg.cn/direct/2bfcd38217cf4a15aeeae2237774ead2.png |
@@ -141,10 +157,36 @@
 | 系统-关于页面.png | https://i-blog.csdnimg.cn/direct/ca26d9e93ead4895bc129f9ccc768651.png |
 | 系统-开源致谢.png | https://i-blog.csdnimg.cn/direct/353e726999e749669e547e14ae2c47dd.png |
 | 设置-检查更新.png | https://i-blog.csdnimg.cn/direct/84b42ce21d1143a281a2107bf69cb7ee.png |
-| 设置-快捷键.png | hhttps://i-blog.csdnimg.cn/direct/7befcd0517344ca2b5bb7bceeb844ef8.png |
+| 设置-快捷键.png | https://i-blog.csdnimg.cn/direct/7befcd0517344ca2b5bb7bceeb844ef8.png |
 | 设置-账号与存储.png | https://i-blog.csdnimg.cn/direct/b7e8b7970cb04f019dc3e91d42395740.png |
 
-### 二、Flutter 端（跨平台移动端）· 共 23 张
+**AI 窗口**
+
+| 图片 | URL 地址 |
+|------|----------|
+| AI窗口-首页.png | https://i-blog.csdnimg.cn/direct/cf31ca2587ee44fab163cf353df6fa01.png |
+| Ai窗口-设置.png | https://i-blog.csdnimg.cn/direct/fdad231e25fe4d0c8cba8d48ed5792bb.png |
+
+**在线文档**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 在线文档-首页.png | https://i-blog.csdnimg.cn/direct/64d1fa42871d45ed94507722ec352b37.png |
+| 在线文档-文档.png | https://i-blog.csdnimg.cn/direct/6c94570f8784446dbfb4120f9ab23ec3.png |
+| 在线文档-表格.png | https://i-blog.csdnimg.cn/direct/4d9c4db9cbe84bb587dd8d0398bacdd9.png |
+| 在线文档-幻灯片.png | https://i-blog.csdnimg.cn/direct/6d17a7377c90423381aef91520ed8616.png |
+| 在线文档-思维导图.png | https://i-blog.csdnimg.cn/direct/6a6aebb700bb4c6e9eb305f0bb0659e2.png |
+
+**机器人与数字伙伴**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 好友-机器人.png | https://i-blog.csdnimg.cn/direct/9742ffb511084588b15079ad8e52b25f.png |
+| 聊天-机器人主页.png | https://i-blog.csdnimg.cn/direct/07065e53b79e497885b48514d3332cb1.png |
+| 聊天-数字伙伴.png | https://i-blog.csdnimg.cn/direct/31336b75ac274502877c0419848bf7f7.png |
+| 聊天-聊天主页.png | https://i-blog.csdnimg.cn/direct/5351b23d2187484f8a9273d545bb15bc.png |
+
+### 二、Flutter 端（跨平台移动端）· 共 22 张
 
 **用户认证**
 
@@ -203,7 +245,7 @@
 | 基础-通用设置.jpg | https://i-blog.csdnimg.cn/direct/c37c15d2aa3c405f88b12e7e1a69fb37.jpeg |
 | 升级.jpg | https://i-blog.csdnimg.cn/direct/844158ae3ebc4671bee3d09271cb4c36.jpeg |
 
-### 三、管理端（manager）· 共 10 张
+### 三、管理端（manager）· 共 9 张
 
 **运营工作台**
 
@@ -215,37 +257,79 @@
 
 | 图片 | URL 地址 |
 |------|----------|
-| 用户管理-用户列表.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
-| 用户管理-用户360.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
+| 用户管理-用户列表.png | https://i-blog.csdnimg.cn/direct/7273d3d42152457a8653bf4ad0e8fd89.png |
+| 用户管理-用户360.png | https://i-blog.csdnimg.cn/direct/0bf3e368b9184118bca508f7b60154e7.png |
 
 **版本发布**
 
 | 图片 | URL 地址 |
 |------|----------|
-| 版本发布-版本管理.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
-| 版本管理.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
-
-**数据**
-
-| 图片 | URL 地址 |
-|------|----------|
-| 日志模块.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
+| 版本发布-版本管理.png | https://i-blog.csdnimg.cn/direct/83ead54145d24ebeb851624dcf11b1da.png |
+| 版本管理.png | https://i-blog.csdnimg.cn/direct/c1b57985e8fc4e16a9346521b428874c.png |
 
 **资源管理**
 
 | 图片 | URL 地址 |
 |------|----------|
-| 文件存储-文件列表.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
-| 表情包-表情包合理.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
+| 文件存储-文件列表.png | https://i-blog.csdnimg.cn/direct/da5ce243319f4ebdbbdf52b09f242821.png |
+| 表情包-表情包合理.png | https://i-blog.csdnimg.cn/direct/28e706011bdb403291401441e108cb2f.png |
 
 **产品与开放**
 
 | 图片 | URL 地址 |
 |------|----------|
-| 产品与开放- 开发者.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
+| 产品与开放- 开发者.png | https://i-blog.csdnimg.cn/direct/476507b912264aeca05b1fe6dd655623.png |
 
 **系统**
 
 | 图片 | URL 地址 |
 |------|----------|
-| 连接监控.png | https://img-blog.csdnimg.cn/把CSDN给的整条链接粘到这里 |
+| 连接监控.png | https://i-blog.csdnimg.cn/direct/08d2795d123441889777fc9860e2d22e.png |
+
+> 开放平台等本地截图已按同一速查表格式上传 CSDN 图床并回填 URL；本地图片与清单一一对应。
+
+### 四、开放平台（open）· 共 17 张
+
+**控制台**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 首页-控制台.png | https://i-blog.csdnimg.cn/direct/7cd286790fc144b898419fc08bd247dd.png |
+
+**身份与接入**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 身份与接入-oauth.png | https://i-blog.csdnimg.cn/direct/c855bd93b3024138b586fa9422331b11.png |
+| auth-端适配.png | https://i-blog.csdnimg.cn/direct/ed58c61bc10a465c9047f08bf854570b.png |
+
+**OAuth 登录配置**
+
+| 图片 | URL 地址 |
+|------|----------|
+| oauth-开发者选项.png | https://i-blog.csdnimg.cn/direct/61114516e7c44538a2ebf0e8d5ce6279.png |
+| oauth登录- 端配置.png | https://i-blog.csdnimg.cn/direct/d0ba3130716e414aa6497eab71134cac.png |
+| oauth登录-设置.png | https://i-blog.csdnimg.cn/direct/e962c7b0198a4b1f848ce7c35601621f.png |
+| ouah登录-创建.png | https://i-blog.csdnimg.cn/direct/a25251cf65414bd5aaff7a98b0085dfa.png |
+
+**推送机器人**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 推送机器人-首页.png | https://i-blog.csdnimg.cn/direct/064098417ff3489287b6ad2ea00a2c7f.png |
+| 推送机器人-设置界面.png | https://i-blog.csdnimg.cn/direct/013381587aa24ec5a4feee220f9f5611.png |
+| 推送机器人-设置签名.png | https://i-blog.csdnimg.cn/direct/b75c461dac174d4ba590c1e3c520faa5.png |
+
+**智能体**
+
+| 图片 | URL 地址 |
+|------|----------|
+| 智能体-首页.png | https://i-blog.csdnimg.cn/direct/d9761f94e2aa4b01b7772578fc34f239.png |
+| 智能体-创建.png | https://i-blog.csdnimg.cn/direct/fb06de63ae2746ec8aa93e2f4abb6ed7.png |
+| 智能体-创建知识源.png | https://i-blog.csdnimg.cn/direct/80baf3522016459285a7fb1ff59f2ba4.png |
+| 智能体-添加mcp.png | https://i-blog.csdnimg.cn/direct/00ea191fb83f4bcabcbcd0b9e7e20cad.png |
+| 智能体-编排提示词模式.png | https://i-blog.csdnimg.cn/direct/ff693addb9754c71a045a0bcf6cdf2ac.png |
+| 智能体-编排模式设置.png | https://i-blog.csdnimg.cn/direct/093d5863ced34d20add6a84e2b5bd32c.png |
+| 智能体-长链接模式.png | https://i-blog.csdnimg.cn/direct/bcb83a4ed6684d64b4126e7a6c3843e8.png |
+
+> 注：`Ai窗口-设置.png` 与 `AI窗口-首页.png` 的大小写不一致，`ouah登录-创建.png` 为本地实际文件名（疑似 `oauth` 笔误）；这里按本地文件名原样登记，若后续重命名请同步改表。

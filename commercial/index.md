@@ -212,7 +212,7 @@
 答：开源版提供社区支持，付费版本提供专业技术支持。
 
 **问：如何获取开源版源码？**
-答：开源版源码可直接从GitHub仓库获取：[beaver-server](https://github.com/beaver-im/beaver-server)、[beaver-mobile](https://github.com/beaver-im/beaver-mobile)、[beaver-desktop](https://github.com/beaver-im/beaver-desktop)
+答：开源版源码可直接从GitHub仓库获取：[beaver-server](https://github.com/beaver-im/beaver-server)、[beaver-mobile](https://github.com/beaver-im/beaver-uniapp)、[beaver-desktop](https://github.com/beaver-im/beaver-desktop)
 
 **问：源码是否包含后门或监控代码？**
 答：我们承诺交付的源码均为纯净代码，不包含任何后门、监控或恶意逻辑。所有代码均可自由审查和修改。

@@ -54,15 +54,6 @@
   </div>
 </div>
 
-## 数据
-
-<div class="screenshots-grid">
-  <div class="screenshot-item">
-    <img src="/screenshots/manager/日志模块.png" alt="客户端日志" />
-    <p>客户端日志</p>
-  </div>
-</div>
-
 ## 资源管理
 
 <div class="screenshots-grid">
