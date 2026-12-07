@@ -237,6 +237,14 @@ export default defineConfig({
           items: [
             { text: '镜像', link: '/deployment/images' }
           ]
+        },
+        {
+          text: '多机组网',
+          items: [
+            { text: '概述', link: '/deployment/wireguard' },
+            { text: 'Ubuntu / Debian', link: '/deployment/wireguard#ubuntu' },
+            { text: 'CentOS 7', link: '/deployment/wireguard#centos7' }
+          ]
         }
       ],
 

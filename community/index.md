@@ -19,8 +19,6 @@ description: 加入海狸IM社区，与其他开发者交流技术，分享经�
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
 -->
 
 

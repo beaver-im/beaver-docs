@@ -19,8 +19,6 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
 -->
 
 

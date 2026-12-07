@@ -15,8 +15,6 @@
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
 -->
 
 # 部署指南
@@ -72,8 +70,11 @@
 ## <img src="/image/deployment/wrench.svg" alt="部署要求" style="width: 32px; height: 32px; vertical-align: middle; margin-right: 8px; display: inline-block;">部署要求
 
 ### 系统要求
-- **操作系统**: CentOS 7.6+
+- **操作系统**: CentOS 7.6+ / Ubuntu 20.04+ / Debian 11+
 - **架构**: x86_64
 - **内存**: 最低 2GB，推荐 2GB+
 - **存储**: 最低 50GB，推荐 200GB+
 - **网络**: 公网IP + 域名
+
+> 若采用多台服务器分布式部署，且机器来自不同厂商，需要先建立虚拟内网，
+> 参见 [多机组网（WireGuard）](./wireguard.md)。

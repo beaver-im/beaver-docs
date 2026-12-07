@@ -19,8 +19,6 @@ description: 向支持海狸 IM 的每一位赞助者致谢，并公示社区捐
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
 -->
 
 # <img src="/image/community/pray.svg" alt="捐献鸣谢" style="width: 32px; height: 32px; vertical-align: middle; margin-right: 8px; display: inline-block;">捐献鸣谢

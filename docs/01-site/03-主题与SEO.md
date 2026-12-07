@@ -3,8 +3,6 @@
   SPDX-License-Identifier: MIT
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
-
-  beaver-docs-header-v1
 -->
 
 # 1.3 主题与 SEO

@@ -19,8 +19,6 @@ description: 支持海狸IM项目发展，您的每一份赞助都将用于项�
   Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
-
-  beaver-docs-header-v1
 -->
 
 # <img src="/image/community/heart.svg" alt="赞助支持" style="width: 32px; height: 32px; vertical-align: middle; margin-right: 8px; display: inline-block;">赞助支持
