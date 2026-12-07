@@ -237,6 +237,12 @@ export default defineConfig({
           items: [
             { text: '镜像', link: '/deployment/images' }
           ]
+        },
+        {
+          text: '多机组网',
+          items: [
+            { text: 'WireGuard 内网互联', link: '/deployment/wireguard' }
+          ]
         }
       ],
 
