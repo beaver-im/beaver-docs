@@ -4,19 +4,19 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 ---
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
-  版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
+  版权所有 © 2024-2026 Beaver IM Team，基于 Apache-2.0 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
   使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
-  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
+  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the Apache License, Version 2.0.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
@@ -26,7 +26,7 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 
 > **重要说明**
 >
-> - 源代码开源许可以各仓库根目录 `LICENSE`（**MIT**）为准。
+> - 源代码开源许可以各仓库根目录 `LICENSE`（**Apache-2.0**）为准。
 > - **无论是否购买商业授权**，各仓库根目录 `LICENSE` 文件、源码头部版权注释**一律不得删除、篡改或替换**；商业授权允许移除前端「关于」署名的范围**仅限采购方自身内部使用的部署**，**不等于**可以删掉 `LICENSE`，也**不等于**交付给第三方的成品可以去掉「关于」。
 > - 本文是使用规范与**商业付费授权指引**。文中「禁止转售 / OEM / SaaS」等额外约束，**仅对签署了书面商业授权合同的付费客户强制生效**。
 > - 移除前端署名称商业授权 ≠ 源码版权买断。著作权永久归原作者；作者可向其他客户出售同类授权。
@@ -36,9 +36,9 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 
 ## 一、开源协议与版权归属
 
-1. 海狸 IM 基于 **MIT** 发布，原始代码版权永久归原作者所有。MIT 仅授予使用权，项目整体版权不转移。
+1. 海狸 IM 基于 **Apache-2.0** 发布，原始代码版权永久归原作者所有。Apache-2.0 授予使用权，项目整体版权不转移。
 2. 二次开发者仅对自行新增、修改的代码片段拥有版权；**禁止冒用原创、禁止宣称整体项目版权归二次开发者所有**。
-3. **无论免费使用还是已购买商业授权**：下载本项目任意仓库代码后，根目录 `LICENSE`（MIT）文件、源码文件头部版权注释**一律不得删除、篡改或替换为其他协议**。付费授权在符合条件时可去掉采购方**自用部署**的前端「关于」页，不包含删除 `LICENSE`；**交付第三方的成品仍须保留前端「关于」**。
+3. **无论免费使用还是已购买商业授权**：下载本项目任意仓库代码后，根目录 `LICENSE`（Apache-2.0）文件、源码文件头部版权注释**一律不得删除、篡改或替换为其他协议**。付费授权在符合条件时可去掉采购方**自用部署**的前端「关于」页，不包含删除 `LICENSE`；**交付第三方的成品仍须保留前端「关于」**。
 
 相关仓库（任选部署均适用本文）：
 
@@ -140,7 +140,7 @@ description: 海狸IM 开源使用边界、前端署名要求与商业授权报�
 - 声称系统为完全自主开发、与海狸 IM 无关
 - 将去署名版本对外宣传为「自有品牌无开源依赖」
 
-> MIT 法理上允许转售源码、搭建 SaaS。从社区生态角度，**不鼓励**整套倒卖纯净源码或直接包装对外 SaaS。若需**移除署名**、**交付第三方客户**、**长期运营 SaaS**，请购买对应商业授权并签署书面合同。
+> Apache-2.0 法理上允许转售源码、搭建 SaaS。从社区生态角度，**不鼓励**整套倒卖纯净源码或直接包装对外 SaaS。若需**移除署名**、**交付第三方客户**、**长期运营 SaaS**，请购买对应商业授权并签署书面合同。
 
 ### 免费自用红线（建议采购对应授权）
 

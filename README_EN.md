@@ -1,25 +1,25 @@
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
-  版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
+  版权所有 © 2024-2026 Beaver IM Team，基于 Apache-2.0 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
   使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
-  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
+  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the Apache License, Version 2.0.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
 
 # Beaver IM Official Documentation
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-3.0.5-blue.svg)](package.json)
 [![Go](https://img.shields.io/badge/go-1.26.8-blue.svg)](https://golang.org/)
 [![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.7.4-green.svg)](https://github.com/zeromicro/go-zero)
@@ -40,7 +40,7 @@ Modular architecture (Core Closed Loop vs. Optional Value-Added Services):
 
 ### Core Features
 
-- **Open Source & Free**: MIT license, commercial self-use allowed
+- **Open Source & Free**: Apache-2.0 license, commercial self-use allowed
 - **Private Deployment**: Complete data autonomy and control
 - **Message Delivery Guarantee**: WebSocket + ACK mechanism and `datasync` incremental sync
 - **Content Security**: Gateway JWT verification, ES256 assertions, and S2S machine tickets
@@ -116,7 +116,7 @@ Issues and pull requests to improve Beaver IM documentation are welcome.
 
 ## License & Legal Disclaimer
 
-This project is licensed under the [MIT License](LICENSE) — see [LICENSE](LICENSE).
+This project is licensed under the [Apache-2.0 License](LICENSE) — see [LICENSE](LICENSE).
 
 Summary:
 

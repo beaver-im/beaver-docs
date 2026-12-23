@@ -1,18 +1,18 @@
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
-  版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
+  版权所有 © 2024-2026 Beaver IM Team，基于 Apache-2.0 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
   使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
-  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
+  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the Apache License, Version 2.0.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
@@ -27,7 +27,7 @@
 
 ### 重要说明（与开源协议的关系）
 
-1. **开源许可以根目录 [LICENSE](LICENSE)（MIT）为准。** MIT 授予使用权，项目整体版权不转移。
+1. **开源许可以根目录 [LICENSE](LICENSE)（Apache-2.0）为准。** Apache-2.0 授予使用权，项目整体版权不转移。
 2. 本文是免责声明与**使用规范 / 署名期望**；商业付费授权的产品线与报价以官方文档为准：  
    [版权与商业授权](https://beaver-im.github.io/beaver-docs/community/license.html)
 3. 「禁止转售 / OEM / SaaS」等额外商业约束，**仅对签署了书面商业授权合同的付费客户强制生效**。
@@ -63,7 +63,7 @@
 
 ### 免费使用与署名（社区规范）
 
-在遵守 MIT 的前提下，本项目鼓励以下免费用法（**须保留署名与 LICENSE**）：
+在遵守 Apache-2.0 的前提下，本项目鼓励以下免费用法（**须保留署名与 LICENSE**）：
 
 - 个人学习、非商用
 - **闭源自用商用**（自己公司业务 / 自己平台的社群与客户），前端须保留「关于」署名
@@ -92,7 +92,7 @@ GitHub: https://github.com/beaver-im/beaver-server
 #### 后端 / 仓库
 
 - 衍生仓库 README 或简介中须注明基于 Beaver IM，并附官方仓库链接
-- **必须保留**根目录 `LICENSE`（MIT）及源码版权注释
+- **必须保留**根目录 `LICENSE`（Apache-2.0）及源码版权注释
 
 ### 商业授权（去署名 / OEM / SaaS）
 
@@ -119,7 +119,7 @@ https://beaver-im.github.io/beaver-docs/community/license.html
 
 ### Relationship to the Open Source License
 
-1. **The open-source grant is the root [LICENSE](LICENSE) (MIT).** MIT grants usage rights; overall copyright does not transfer.
+1. **The open-source grant is the root [LICENSE](LICENSE) (Apache-2.0).** Apache-2.0 grants usage rights; overall copyright does not transfer.
 2. This file is a disclaimer plus **community usage / attribution expectations**. Commercial product lines and pricing:  
    [Copyright & Commercial Licensing](https://beaver-im.github.io/beaver-docs/community/license.html)
 3. Extra commercial restrictions (resale / OEM / SaaS) are **binding on paying customers who signed a written commercial agreement**.
@@ -147,7 +147,7 @@ Users bear full legal responsibility for misuse. Developers are not liable for u
 
 ### Free Use & Attribution (Community Norms)
 
-Under MIT, free use is encouraged when attribution and `LICENSE` are kept:
+Under Apache-2.0, free use is encouraged when attribution and `LICENSE` are kept:
 
 - Personal learning / non-commercial
 - **Closed-source self-use commercial** (your own business / your own community users) with frontend About attribution
@@ -170,7 +170,7 @@ GitHub: https://github.com/beaver-im/beaver-server
 #### Backend / repo
 
 - Derivative READMEs must credit Beaver IM with a link
-- Keep root `LICENSE` (MIT) and copyright headers
+- Keep root `LICENSE` (Apache-2.0) and copyright headers
 
 ### Commercial Licensing
 
@@ -193,7 +193,7 @@ Cease use, report to authorities, preserve evidence, cooperate with investigatio
 
 ## Related documents
 
-- [LICENSE](LICENSE) — MIT
+- [LICENSE](LICENSE) — Apache-2.0
 - [SECURITY.md](SECURITY.md) — security policy
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contributing
 - [版权与商业授权（文档站）](https://beaver-im.github.io/beaver-docs/community/license.html)

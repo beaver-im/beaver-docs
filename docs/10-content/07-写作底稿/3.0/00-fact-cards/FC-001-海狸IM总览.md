@@ -1,6 +1,6 @@
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
@@ -35,7 +35,7 @@
 | 桌面端 Electron + Vue3，版本 3.0.4 | `beaver-desktop/package.json:4` |
 | 移动端 Flutter | `beaver-flutter/pubspec.yaml` |
 | 后端 Go + go-zero | `beaver-server/README.md` |
-| MIT 协议，部署端须保留「关于」署名「基于海狸 IM 开发」+ 仓库地址，不得删改 LICENSE | `beaver-server/LEGAL.md` |
+| Apache-2.0 协议，部署端须保留「关于」署名「基于海狸 IM 开发」+ 仓库地址，不得删改 LICENSE | `beaver-server/LEGAL.md` |
 
 ## 边界（不能写）
 

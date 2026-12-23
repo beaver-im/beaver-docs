@@ -1,25 +1,25 @@
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
   中文：
   本文件为海狸 IM（Beaver IM）开源项目源代码。
-  版权所有 © 2024-2026 Beaver IM Team，基于 MIT 协议授权。
+  版权所有 © 2024-2026 Beaver IM Team，基于 Apache-2.0 协议授权。
   禁止删除、篡改或替换本文件头部版权与许可声明。
   使用与商业授权说明：https://beaver-im.github.io/beaver-docs/community/license.html
 
   English:
   This file is part of the Beaver IM open-source project.
-  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the MIT License.
+  Copyright (c) 2024-2026 Beaver IM Team. Licensed under the Apache License, Version 2.0.
   Do not remove, alter, or replace this copyright and license header.
   Usage & commercial licensing: https://beaver-im.github.io/beaver-docs/community/license.html
 -->
 
 # 海狸 IM 官方文档
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-3.0.5-blue.svg)](package.json)
 [![Go](https://img.shields.io/badge/go-1.26.8-blue.svg)](https://golang.org/)
 [![Go-Zero](https://img.shields.io/badge/Go--Zero-v1.7.4-green.svg)](https://github.com/zeromicro/go-zero)
@@ -37,7 +37,7 @@
 
 ### 核心特性
 
-- **开源免费**：MIT 协议开源，个人学习、闭源自用商用及二次开源均可免费
+- **开源免费**：Apache-2.0 协议开源，个人学习、闭源自用商用及二次开源均可免费
 - **私有化部署**：核心服务独立闭环，数据完全自主控制
 - **消息必达**：WebSocket + ACK 机制与 `datasync` 增量同步保证消息送达
 - **内容安全**：网关 JWT 验签 + ES256 断言与 S2S Token隔离
@@ -109,7 +109,7 @@
 
 ## 开源协议与免责声明
 
-本项目基于 [MIT](LICENSE) 协议开源，详见 [LICENSE](LICENSE)。
+本项目基于 [Apache-2.0](LICENSE) 协议开源，详见 [LICENSE](LICENSE)。
 
 使用要点（摘要）：
 

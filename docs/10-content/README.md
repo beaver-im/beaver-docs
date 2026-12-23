@@ -1,6 +1,6 @@
 <!--
   Copyright (c) 2024-2026 Beaver IM Team
-  SPDX-License-Identifier: MIT
+  SPDX-License-Identifier: Apache-2.0
   Project: beaver-docs
   https://github.com/beaver-im/beaver-docs
 
@@ -26,7 +26,7 @@
 | 机器人 Webhook 校验 HMAC-SHA256（时间戳 1h）、关键词、IP 白名单 | `beaver-server-package/beaver-server-open/.../botsendlogic.go` | 开放平台 / 机器人实战 |
 | 在线文档 Yjs 房间 `docId@epoch`、根类型 `Y.XmlFragment('prosemirror')`、离线态 IndexedDB 400ms 防抖 | `beaver-desktop/packages/app-doc/.../useDocProvider.ts` | 协同编辑原理 |
 | 133 张真实截图 | `beaver-docs/public/screenshots/` | 全平台配图，发布前打码 |
-| MIT 协议，部署端须有"关于"署名"基于海狸 IM 开发"+仓库地址；不得删改 LICENSE | `beaver-server/LEGAL.md` | 合规说明 / 开源态度 |
+| Apache-2.0 协议，部署端须有"关于"署名"基于海狸 IM 开发"+仓库地址；不得删改 LICENSE | `beaver-server/LEGAL.md` | 合规说明 / 开源态度 |
 
 一句话定位：**一个能私有化、代码全公开、工程细节经得起看的开源 IM。** 内容要证明这句话，不是喊这句话。
 
